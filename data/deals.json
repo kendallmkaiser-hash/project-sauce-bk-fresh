@@ -19,24 +19,6 @@
   },
   {
     "id": "deal-flipp-2",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "BONELESS CHICKEN TENDERS",
-    "description": "",
-    "price": 1.99,
-    "unit": "per lb",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "chicken"
-    ]
-  },
-  {
-    "id": "deal-flipp-3",
     "storeId": "aldi-downtown",
     "storeName": "ALDI",
     "title": "Family Pack Chicken Breasts",
@@ -49,6 +31,24 @@
     "source": "flipp",
     "validFrom": "2026-11-25T05:00:00+00:00",
     "validTo": "2026-12-02T04:59:59+00:00",
+    "tags": [
+      "chicken"
+    ]
+  },
+  {
+    "id": "deal-flipp-3",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "BONELESS CHICKEN TENDERS",
+    "description": "",
+    "price": 1.99,
+    "unit": "per lb",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
     "tags": [
       "chicken"
     ]
@@ -217,8 +217,8 @@
   },
   {
     "id": "deal-flipp-13",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "BUMBLE BEE WHITE CHICKEN",
     "description": "",
     "price": 2.29,
@@ -235,8 +235,8 @@
   },
   {
     "id": "deal-flipp-14",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "BUMBLE BEE WHITE CHICKEN",
     "description": "",
     "price": 2.29,
@@ -307,12 +307,12 @@
   },
   {
     "id": "deal-flipp-18",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "BELL & EVANS CHICKEN DRUMSTICKS",
     "description": "",
     "price": 3.69,
-    "unit": "each",
+    "unit": "per lb",
     "originalPrice": null,
     "category": "meat",
     "type": "weekly-flyer",
@@ -325,12 +325,12 @@
   },
   {
     "id": "deal-flipp-19",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "BELL & EVANS CHICKEN DRUMSTICKS",
     "description": "",
     "price": 3.69,
-    "unit": "per lb",
+    "unit": "each",
     "originalPrice": null,
     "category": "meat",
     "type": "weekly-flyer",
@@ -361,11 +361,11 @@
   },
   {
     "id": "deal-flipp-21",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "THIN SLICED CHICKEN BREAST FOR CUTLETS",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "FUD CHICKEN FRANKS",
     "description": "",
-    "price": 3.99,
+    "price": 6,
     "unit": "each",
     "originalPrice": null,
     "category": "meat",
@@ -379,11 +379,11 @@
   },
   {
     "id": "deal-flipp-22",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "FUD CHICKEN FRANKS",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "THIN SLICED CHICKEN BREAST FOR CUTLETS",
     "description": "",
-    "price": 6,
+    "price": 3.99,
     "unit": "each",
     "originalPrice": null,
     "category": "meat",
@@ -580,6 +580,24 @@
     "id": "deal-flipp-33",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
+    "title": "HONEYCOMB BEEF TRIPE",
+    "description": "",
+    "price": 8.99,
+    "unit": "per lb",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "beef"
+    ]
+  },
+  {
+    "id": "deal-flipp-34",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "NATHAN'S BEEF FRANKS",
     "description": "",
     "price": 4.99,
@@ -595,7 +613,7 @@
     ]
   },
   {
-    "id": "deal-flipp-34",
+    "id": "deal-flipp-35",
     "storeId": "aldi-downtown",
     "storeName": "ALDI",
     "title": "Fresh Organic 85/15 Grass-Fed Ground Beef",
@@ -614,31 +632,13 @@
     ]
   },
   {
-    "id": "deal-flipp-35",
+    "id": "deal-flipp-36",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Stop & Shop 80% Lean Ground Beef",
     "description": "BUY ONE Stop & Shop 80% Lean Ground Beef GET THESE Stop & Shop Yellow Onions, Stop & Shop Chili Seasoning, Stop & Shop Tomatoes, Stop & Shop Beans, Jiffy Corn Muffin Mix FREE*",
     "price": 3.99,
     "unit": "per lb",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "beef"
-    ]
-  },
-  {
-    "id": "deal-flipp-36",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "GROUND BEEF",
-    "description": "",
-    "price": 7.99,
-    "unit": "each",
     "originalPrice": null,
     "category": "meat",
     "type": "weekly-flyer",
@@ -671,10 +671,10 @@
     "id": "deal-flipp-38",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
-    "title": "HONEYCOMB BEEF TRIPE",
+    "title": "GROUND BEEF",
     "description": "",
-    "price": 8.99,
-    "unit": "per lb",
+    "price": 7.99,
+    "unit": "each",
     "originalPrice": null,
     "category": "meat",
     "type": "weekly-flyer",
@@ -743,24 +743,6 @@
     "id": "deal-flipp-42",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
-    "title": "GRASS FED BEEF SMASH BURGERS",
-    "description": "",
-    "price": 11.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "beef"
-    ]
-  },
-  {
-    "id": "deal-flipp-43",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
     "title": "U.S.D.A. Choice Beef FLAP MEAT FOR CHURRASCO",
     "description": "",
     "price": 13.99,
@@ -774,6 +756,24 @@
     "tags": [
       "beef",
       "meat"
+    ]
+  },
+  {
+    "id": "deal-flipp-43",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "GRASS FED BEEF SMASH BURGERS",
+    "description": "",
+    "price": 11.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "beef"
     ]
   },
   {
@@ -870,9 +870,9 @@
     "id": "deal-flipp-49",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
-    "title": "ASSORTED RIB & LOIN END PORK CHOP COMBINATION",
+    "title": "CURLY'S BBQ PULLED PORK",
     "description": "",
-    "price": 1.79,
+    "price": 5.99,
     "unit": "each",
     "originalPrice": null,
     "category": "meat",
@@ -886,42 +886,6 @@
   },
   {
     "id": "deal-flipp-50",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "CENTER CUT PORK CHOPS",
-    "description": "",
-    "price": 1.99,
-    "unit": "per lb",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "pork"
-    ]
-  },
-  {
-    "id": "deal-flipp-51",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "PORK NECK BONES",
-    "description": "",
-    "price": 1.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "pork"
-    ]
-  },
-  {
-    "id": "deal-flipp-52",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "COUNTRY STYLE PORK RIBS",
@@ -939,25 +903,7 @@
     ]
   },
   {
-    "id": "deal-flipp-53",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "PULLED PORK",
-    "description": "",
-    "price": 9.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "pork"
-    ]
-  },
-  {
-    "id": "deal-flipp-54",
+    "id": "deal-flipp-51",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "WHOLE PORK SPARE RIBS",
@@ -975,13 +921,67 @@
     ]
   },
   {
-    "id": "deal-flipp-55",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "PORK RIB BELLIES",
+    "id": "deal-flipp-52",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "ASSORTED RIB & LOIN END PORK CHOP COMBINATION",
     "description": "",
-    "price": 2.99,
+    "price": 1.79,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "pork"
+    ]
+  },
+  {
+    "id": "deal-flipp-53",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "CENTER CUT PORK CHOPS",
+    "description": "",
+    "price": 1.99,
     "unit": "per lb",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "pork"
+    ]
+  },
+  {
+    "id": "deal-flipp-54",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "PORK NECK BONES",
+    "description": "",
+    "price": 1.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "pork"
+    ]
+  },
+  {
+    "id": "deal-flipp-55",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "PULLED PORK",
+    "description": "",
+    "price": 9.99,
+    "unit": "each",
     "originalPrice": null,
     "category": "meat",
     "type": "weekly-flyer",
@@ -996,9 +996,9 @@
     "id": "deal-flipp-56",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
-    "title": "SMOKED PORK CHOPS",
+    "title": "PORK RIB BELLIES",
     "description": "",
-    "price": 3.99,
+    "price": 2.99,
     "unit": "per lb",
     "originalPrice": null,
     "category": "meat",
@@ -1030,12 +1030,12 @@
   },
   {
     "id": "deal-flipp-58",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "CURLY'S BBQ PULLED PORK",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "SMOKED PORK CHOPS",
     "description": "",
-    "price": 5.99,
-    "unit": "each",
+    "price": 3.99,
+    "unit": "per lb",
     "originalPrice": null,
     "category": "meat",
     "type": "weekly-flyer",
@@ -1084,11 +1084,11 @@
   },
   {
     "id": "deal-flipp-61",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "CAROLINA RICE",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Carolina Jasmine Rice",
     "description": "",
-    "price": 12.99,
+    "price": 5.99,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -1102,11 +1102,11 @@
   },
   {
     "id": "deal-flipp-62",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "CAROLINA JASMINE RICE",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "CAROLINA BASMATI RICE",
     "description": "",
-    "price": 16.99,
+    "price": 5.49,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -1140,9 +1140,9 @@
     "id": "deal-flipp-64",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
-    "title": "GOYA YELLOW RICE MIX",
+    "title": "CAROLINA RICE",
     "description": "",
-    "price": 5,
+    "price": 12.99,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -1156,6 +1156,24 @@
   },
   {
     "id": "deal-flipp-65",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "CAROLINA JASMINE RICE",
+    "description": "",
+    "price": 16.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-flipp-66",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "GOYA YELLOW RICE MIX",
@@ -1173,12 +1191,12 @@
     ]
   },
   {
-    "id": "deal-flipp-66",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Carolina Jasmine Rice",
+    "id": "deal-flipp-67",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "GOYA YELLOW RICE MIX",
     "description": "",
-    "price": 5.99,
+    "price": 5,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -1191,7 +1209,7 @@
     ]
   },
   {
-    "id": "deal-flipp-67",
+    "id": "deal-flipp-68",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "CAROLINA BASMATI RICE",
@@ -1209,30 +1227,12 @@
     ]
   },
   {
-    "id": "deal-flipp-68",
+    "id": "deal-flipp-69",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
-    "title": "CAROLINA BASMATI RICE",
+    "title": "KRASDALE RICE",
     "description": "",
-    "price": 5.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-flipp-69",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Ben's Original Long Grain Rice",
-    "description": "",
-    "price": 6.99,
+    "price": 9.99,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -1246,11 +1246,11 @@
   },
   {
     "id": "deal-flipp-70",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "KRASDALE RICE",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Ben's Original Long Grain Rice",
     "description": "",
-    "price": 9.99,
+    "price": 6.99,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -1429,8 +1429,8 @@
   },
   {
     "id": "deal-flipp-80",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "BARILLA PROTEIN+ PASTA",
     "description": "",
     "price": 2.99,
@@ -1447,8 +1447,8 @@
   },
   {
     "id": "deal-flipp-81",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "BARILLA PROTEIN+ PASTA",
     "description": "",
     "price": 2.99,
@@ -1612,9 +1612,9 @@
     "id": "deal-flipp-90",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
-    "title": "JUST CRACK AN EGG",
+    "title": "BOB EVANS CAGE FREE EGG WHITES",
     "description": "",
-    "price": 6,
+    "price": 4.49,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
@@ -1628,9 +1628,9 @@
     "id": "deal-flipp-91",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
-    "title": "BOB EVANS CAGE FREE EGG WHITES",
+    "title": "JUST CRACK AN EGG",
     "description": "",
-    "price": 4.49,
+    "price": 6,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
@@ -1696,11 +1696,11 @@
   },
   {
     "id": "deal-flipp-95",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "SKIM PLUS MILK",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "PARMALAT MILK",
     "description": "",
-    "price": 5.99,
+    "price": 3.49,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
@@ -1714,11 +1714,11 @@
   },
   {
     "id": "deal-flipp-96",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "PARMALAT MILK",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "SKIM PLUS MILK",
     "description": "",
-    "price": 3.49,
+    "price": 5.99,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
@@ -1750,8 +1750,8 @@
   },
   {
     "id": "deal-flipp-98",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "SPRING FARM EVAPORATED MILK",
     "description": "",
     "price": 0.99,
@@ -1768,8 +1768,8 @@
   },
   {
     "id": "deal-flipp-99",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "SPRING FARM EVAPORATED MILK",
     "description": "",
     "price": 0.99,
@@ -1806,24 +1806,6 @@
     "id": "deal-flipp-101",
     "storeId": "family-dollar-myrtle",
     "storeName": "Family Dollar",
-    "title": "Nestlé Rich Milk Chocolate Hot Cocoa Mix",
-    "description": "",
-    "price": 2.95,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-10-13T04:00:00+00:00",
-    "validTo": "2026-12-26T04:59:59+00:00",
-    "tags": [
-      "milk"
-    ]
-  },
-  {
-    "id": "deal-flipp-102",
-    "storeId": "family-dollar-myrtle",
-    "storeName": "Family Dollar",
     "title": "Nestlé Rich Milk Chocolate Hot Cocoa",
     "description": "",
     "price": 2.95,
@@ -1834,6 +1816,24 @@
     "source": "flipp",
     "validFrom": "2026-11-29T05:00:00+00:00",
     "validTo": "2026-12-06T04:59:59+00:00",
+    "tags": [
+      "milk"
+    ]
+  },
+  {
+    "id": "deal-flipp-102",
+    "storeId": "family-dollar-myrtle",
+    "storeName": "Family Dollar",
+    "title": "Nestlé Rich Milk Chocolate Hot Cocoa Mix",
+    "description": "",
+    "price": 2.95,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-10-13T04:00:00+00:00",
+    "validTo": "2026-12-26T04:59:59+00:00",
     "tags": [
       "milk"
     ]
@@ -1858,11 +1858,11 @@
   },
   {
     "id": "deal-flipp-104",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Sara Lee Bread",
-    "description": "DEAL LOCK",
-    "price": 6,
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "KRASDALE GIANT WHITE BREAD",
+    "description": "",
+    "price": 1.99,
     "unit": "each",
     "originalPrice": null,
     "category": "bakery",
@@ -1894,8 +1894,26 @@
   },
   {
     "id": "deal-flipp-106",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "OROWEAT STONEGROUND 100% WHOLE WHEAT BREAD",
+    "description": "",
+    "price": 3.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "bread"
+    ]
+  },
+  {
+    "id": "deal-flipp-107",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "SARA LEE CLASSIC 100% WHOLE WHEAT BREAD",
     "description": "",
     "price": 3.99,
@@ -1911,7 +1929,7 @@
     ]
   },
   {
-    "id": "deal-flipp-107",
+    "id": "deal-flipp-108",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "OROWEAT STONE GROUND 100% WHOLE WHEAT BREAD",
@@ -1929,7 +1947,43 @@
     ]
   },
   {
-    "id": "deal-flipp-108",
+    "id": "deal-flipp-109",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "SARA LEE CLASSIC 100% WHOLE WHEAT BREAD",
+    "description": "",
+    "price": 3.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "bakery",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "bread"
+    ]
+  },
+  {
+    "id": "deal-flipp-110",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Sara Lee Bread",
+    "description": "DEAL LOCK",
+    "price": 6,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "bakery",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "bread"
+    ]
+  },
+  {
+    "id": "deal-flipp-111",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Nature's Promise Sourdough Bread",
@@ -1947,7 +2001,7 @@
     ]
   },
   {
-    "id": "deal-flipp-109",
+    "id": "deal-flipp-112",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Nature's Promise Sliced Sourdough Bread",
@@ -1965,25 +2019,7 @@
     ]
   },
   {
-    "id": "deal-flipp-110",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "KRASDALE GIANT WHITE BREAD",
-    "description": "",
-    "price": 1.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "bakery",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "bread"
-    ]
-  },
-  {
-    "id": "deal-flipp-111",
+    "id": "deal-flipp-113",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "The Bakery Challah Bread",
@@ -2001,7 +2037,7 @@
     ]
   },
   {
-    "id": "deal-flipp-112",
+    "id": "deal-flipp-114",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "STOUFFER'S FRENCH BREAD PIZZA",
@@ -2019,7 +2055,7 @@
     ]
   },
   {
-    "id": "deal-flipp-113",
+    "id": "deal-flipp-115",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Stouffer's French Bread Pizza",
@@ -2037,46 +2073,10 @@
     ]
   },
   {
-    "id": "deal-flipp-114",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "NATURE'S OWN PERFECTLY CRAFTED BREAD",
-    "description": "",
-    "price": 3.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "bakery",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "bread"
-    ]
-  },
-  {
-    "id": "deal-flipp-115",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "NATURE'S OWN PERFECTLY CRAFTED BREAD",
-    "description": "",
-    "price": 3.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "bakery",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "bread"
-    ]
-  },
-  {
     "id": "deal-flipp-116",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
-    "title": "SARA LEE CLASSIC 100% WHOLE WHEAT BREAD",
+    "title": "NATURE'S OWN PERFECTLY CRAFTED BREAD",
     "description": "",
     "price": 3.99,
     "unit": "each",
@@ -2092,14 +2092,14 @@
   },
   {
     "id": "deal-flipp-117",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "OROWEAT STONEGROUND 100% WHOLE WHEAT BREAD",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "NATURE'S OWN PERFECTLY CRAFTED BREAD",
     "description": "",
     "price": 3.99,
     "unit": "each",
     "originalPrice": null,
-    "category": "meat",
+    "category": "bakery",
     "type": "weekly-flyer",
     "source": "flipp",
     "validFrom": "2026-11-27T05:00:00+00:00",
@@ -2128,11 +2128,11 @@
   },
   {
     "id": "deal-flipp-119",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Stop & Shop Vegetables",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "V8 VEGETABLE JUICE",
     "description": "",
-    "price": 0.99,
+    "price": 4.49,
     "unit": "each",
     "originalPrice": null,
     "category": "produce",
@@ -2140,9 +2140,7 @@
     "source": "flipp",
     "validFrom": "2026-11-27T05:00:00+00:00",
     "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "vegetables"
-    ]
+    "tags": []
   },
   {
     "id": "deal-flipp-120",
@@ -2164,9 +2162,9 @@
     "id": "deal-flipp-121",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
-    "title": "V8 VEGETABLE JUICE",
+    "title": "KRASDALE VEGETABLES",
     "description": "",
-    "price": 4.49,
+    "price": 5,
     "unit": "each",
     "originalPrice": null,
     "category": "produce",
@@ -2174,15 +2172,17 @@
     "source": "flipp",
     "validFrom": "2026-11-27T05:00:00+00:00",
     "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": []
+    "tags": [
+      "vegetables"
+    ]
   },
   {
     "id": "deal-flipp-122",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "KRASDALE VEGETABLES",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Stop & Shop Vegetables",
     "description": "",
-    "price": 5,
+    "price": 0.99,
     "unit": "each",
     "originalPrice": null,
     "category": "produce",
@@ -2500,18 +2500,18 @@
   },
   {
     "id": "deal-flipp-140",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "KASHI CEREAL",
+    "storeId": "family-dollar-myrtle",
+    "storeName": "Family Dollar",
+    "title": "Malt-O-Meal Cereals",
     "description": "",
-    "price": 5.49,
+    "price": 8,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
     "type": "weekly-flyer",
     "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
+    "validFrom": "2026-11-29T05:00:00+00:00",
+    "validTo": "2026-12-06T04:59:59+00:00",
     "tags": [
       "cereal"
     ]
@@ -2538,9 +2538,9 @@
     "id": "deal-flipp-142",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
-    "title": "MALT-O-MEAL CEREAL",
+    "title": "KASHI CEREAL",
     "description": "",
-    "price": 3.99,
+    "price": 5.49,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -2554,8 +2554,8 @@
   },
   {
     "id": "deal-flipp-143",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "MALT-O-MEAL CEREAL",
     "description": "",
     "price": 3.99,
@@ -2574,9 +2574,9 @@
     "id": "deal-flipp-144",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
-    "title": "POST PEBBLES CEREAL",
+    "title": "MALT-O-MEAL CEREAL",
     "description": "",
-    "price": 7.99,
+    "price": 3.99,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -2590,6 +2590,24 @@
   },
   {
     "id": "deal-flipp-145",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "KELLOGG'S SPECIAL K CEREAL",
+    "description": "",
+    "price": 4.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "cereal"
+    ]
+  },
+  {
+    "id": "deal-flipp-146",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "POST PEBBLES CEREAL",
@@ -2607,30 +2625,12 @@
     ]
   },
   {
-    "id": "deal-flipp-146",
-    "storeId": "family-dollar-myrtle",
-    "storeName": "Family Dollar",
-    "title": "Malt-O-Meal Cereals",
-    "description": "",
-    "price": 8,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-29T05:00:00+00:00",
-    "validTo": "2026-12-06T04:59:59+00:00",
-    "tags": [
-      "cereal"
-    ]
-  },
-  {
     "id": "deal-flipp-147",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
-    "title": "KELLOGG'S SPECIAL K CEREAL",
+    "title": "POST PEBBLES CEREAL",
     "description": "",
-    "price": 4.99,
+    "price": 7.99,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -2802,6 +2802,24 @@
   },
   {
     "id": "deal-flipp-157",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Turkey Hill Ice Cream or Frozen Dairy Dessert",
+    "description": "",
+    "price": 3.49,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "frozen"
+    ]
+  },
+  {
+    "id": "deal-flipp-158",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Select Good & Gather frozen shrimp",
@@ -2819,7 +2837,7 @@
     ]
   },
   {
-    "id": "deal-flipp-158",
+    "id": "deal-flipp-159",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Totino's 130 ct. frozen pizza rolls",
@@ -2832,24 +2850,6 @@
     "source": "flipp",
     "validFrom": "2026-11-30T05:00:00+00:00",
     "validTo": "2026-12-06T04:59:59+00:00",
-    "tags": [
-      "frozen"
-    ]
-  },
-  {
-    "id": "deal-flipp-159",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Turkey Hill Ice Cream or Frozen Dairy Dessert",
-    "description": "",
-    "price": 3.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
     "tags": [
       "frozen"
     ]
@@ -2892,38 +2892,6 @@
   },
   {
     "id": "deal-flipp-162",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Tate's Bake Shop holiday cookies & candy bark.†",
-    "description": "Sale",
-    "price": 9,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "canned",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-30T05:00:00+00:00",
-    "validTo": "2026-12-06T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-163",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Select Favorite Day™ 40-ct. candy canes",
-    "description": "Sale",
-    "price": 6,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "canned",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-30T05:00:00+00:00",
-    "validTo": "2026-12-06T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-164",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Nature's Promise Organic Seaweed Snacks",
@@ -2940,6 +2908,38 @@
       "organic",
       "snacks"
     ]
+  },
+  {
+    "id": "deal-flipp-163",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Tate's Bake Shop holiday cookies & candy bark.†",
+    "description": "Sale",
+    "price": 9,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "canned",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-30T05:00:00+00:00",
+    "validTo": "2026-12-06T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-164",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Select Favorite Day™ 40-ct. candy canes",
+    "description": "Sale",
+    "price": 6,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "canned",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-30T05:00:00+00:00",
+    "validTo": "2026-12-06T04:59:59+00:00",
+    "tags": []
   },
   {
     "id": "deal-flipp-165",
@@ -2961,11 +2961,11 @@
   },
   {
     "id": "deal-flipp-166",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Ziploc Sandwich or Snack Bags",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "SNACK FACTORY PRETZEL CRISPS",
     "description": "",
-    "price": 4.49,
+    "price": 3.49,
     "unit": "each",
     "originalPrice": null,
     "category": "snacks",
@@ -2993,11 +2993,11 @@
   },
   {
     "id": "deal-flipp-168",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "SNACK FACTORY PRETZEL CRISPS",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Ziploc Sandwich or Snack Bags",
     "description": "",
-    "price": 3.49,
+    "price": 4.49,
     "unit": "each",
     "originalPrice": null,
     "category": "snacks",
@@ -3097,6 +3097,24 @@
   },
   {
     "id": "deal-flipp-174",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "KRASDALE CORN OIL",
+    "description": "",
+    "price": 7.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "oil"
+    ]
+  },
+  {
+    "id": "deal-flipp-175",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "BRUNSWICK SARDINES IN OIL",
@@ -3114,30 +3132,12 @@
     ]
   },
   {
-    "id": "deal-flipp-175",
+    "id": "deal-flipp-176",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "MAZOLA CORN OIL",
     "description": "",
     "price": 5.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "oil"
-    ]
-  },
-  {
-    "id": "deal-flipp-176",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "KRASDALE CORN OIL",
-    "description": "",
-    "price": 7.99,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -3277,42 +3277,6 @@
   },
   {
     "id": "deal-flipp-184",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "GOYA BEANS",
-    "description": "",
-    "price": 1.79,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "canned",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "beans"
-    ]
-  },
-  {
-    "id": "deal-flipp-185",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "GOYA BEANS GUISADAS",
-    "description": "",
-    "price": 1.79,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "canned",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "beans"
-    ]
-  },
-  {
-    "id": "deal-flipp-186",
     "storeId": "family-dollar-myrtle",
     "storeName": "Family Dollar",
     "title": "Old El Paso Traditional Refried Beans",
@@ -3330,9 +3294,9 @@
     ]
   },
   {
-    "id": "deal-flipp-187",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "id": "deal-flipp-185",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "JACK RABBIT BEANS",
     "description": "",
     "price": 3,
@@ -3348,9 +3312,45 @@
     ]
   },
   {
-    "id": "deal-flipp-188",
+    "id": "deal-flipp-186",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "GOYA BEANS",
+    "description": "",
+    "price": 1.79,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "canned",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "beans"
+    ]
+  },
+  {
+    "id": "deal-flipp-187",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
+    "title": "GOYA BEANS GUISADAS",
+    "description": "",
+    "price": 1.79,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "canned",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "beans"
+    ]
+  },
+  {
+    "id": "deal-flipp-188",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "JACK RABBIT BEANS",
     "description": "",
     "price": 3,
@@ -3369,6 +3369,24 @@
     "id": "deal-flipp-189",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
+    "title": "BORDEN ASSORTED CHEESE",
+    "description": "",
+    "price": 5,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-190",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "TILLAMOOK ASSORTED CHEESE",
     "description": "",
     "price": 3.99,
@@ -3384,7 +3402,7 @@
     ]
   },
   {
-    "id": "deal-flipp-190",
+    "id": "deal-flipp-191",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "KRASDALE CHEDDAR CHEESE",
@@ -3402,7 +3420,7 @@
     ]
   },
   {
-    "id": "deal-flipp-191",
+    "id": "deal-flipp-192",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Select Tillamook 8-oz. cheese.",
@@ -3415,24 +3433,6 @@
     "source": "flipp",
     "validFrom": "2026-11-30T05:00:00+00:00",
     "validTo": "2026-12-06T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-flipp-192",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Kerrygold Chunk Cheese",
-    "description": "",
-    "price": 3.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
     "tags": [
       "cheese"
     ]
@@ -3457,11 +3457,11 @@
   },
   {
     "id": "deal-flipp-194",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "FRIENDSHIP FARMER CHEESE",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Kerrygold Chunk Cheese",
     "description": "",
-    "price": 7,
+    "price": 3.49,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
@@ -3475,42 +3475,6 @@
   },
   {
     "id": "deal-flipp-195",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Boursin Gourmet Cheese",
-    "description": "",
-    "price": 6.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-flipp-196",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "SARGENTO SHREDDED CHEESES",
-    "description": "",
-    "price": 6,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-flipp-197",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "KRASDALE ASSORTED CHEESES",
@@ -3528,7 +3492,7 @@
     ]
   },
   {
-    "id": "deal-flipp-198",
+    "id": "deal-flipp-196",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "GALBANI STRING CHEESE",
@@ -3546,25 +3510,7 @@
     ]
   },
   {
-    "id": "deal-flipp-199",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "BORDEN ASSORTED CHEESE",
-    "description": "",
-    "price": 5,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-flipp-200",
+    "id": "deal-flipp-197",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "SCHREIBER STRING CHEESE",
@@ -3582,64 +3528,10 @@
     ]
   },
   {
-    "id": "deal-flipp-201",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Boar's Head American Cheese",
-    "description": "",
-    "price": 7.99,
-    "unit": "per lb",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-flipp-202",
+    "id": "deal-flipp-198",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
-    "title": "BOAR'S HEAD MUENSTER CHEESE",
-    "description": "",
-    "price": 6.99,
-    "unit": "per lb",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-flipp-203",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Alpine Lace Swiss Cheese",
-    "description": "",
-    "price": 7.99,
-    "unit": "per lb",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-flipp-204",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "LAND O LAKES ASSORTED CHEESE",
+    "title": "FRIENDSHIP FARMER CHEESE",
     "description": "",
     "price": 7,
     "unit": "each",
@@ -3654,7 +3546,61 @@
     ]
   },
   {
-    "id": "deal-flipp-205",
+    "id": "deal-flipp-199",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Boursin Gourmet Cheese",
+    "description": "",
+    "price": 6.49,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-200",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "SARGENTO SHREDDED CHEESES",
+    "description": "",
+    "price": 6,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-201",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "GREAT LAKES AMERICAN CHEESE",
+    "description": "",
+    "price": 4.99,
+    "unit": "per lb",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-202",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "ALPINE LACE SWISS CHEESE",
@@ -3672,12 +3618,66 @@
     ]
   },
   {
-    "id": "deal-flipp-206",
+    "id": "deal-flipp-203",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
-    "title": "GREAT LAKES AMERICAN CHEESE",
+    "title": "BOAR'S HEAD MUENSTER CHEESE",
     "description": "",
-    "price": 4.99,
+    "price": 6.99,
+    "unit": "per lb",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-204",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Alpine Lace Swiss Cheese",
+    "description": "",
+    "price": 7.99,
+    "unit": "per lb",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-205",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "LAND O LAKES ASSORTED CHEESE",
+    "description": "",
+    "price": 7,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-206",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Boar's Head American Cheese",
+    "description": "",
+    "price": 7.99,
     "unit": "per lb",
     "originalPrice": null,
     "category": "dairy",
@@ -3800,6 +3800,22 @@
   },
   {
     "id": "deal-flipp-213",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "THE GREEK GODS YOGURT",
+    "description": "",
+    "price": 4.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-214",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "CABOT GREEK YOGURT",
@@ -3815,7 +3831,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-214",
+    "id": "deal-flipp-215",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "LA YOGURT YOGURT",
@@ -3831,7 +3847,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-215",
+    "id": "deal-flipp-216",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Chobani 4.5-oz. single-serve Greek yogurt",
@@ -3844,22 +3860,6 @@
     "source": "flipp",
     "validFrom": "2026-11-30T05:00:00+00:00",
     "validTo": "2026-12-06T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-216",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "THE GREEK GODS YOGURT",
-    "description": "",
-    "price": 4.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
     "tags": []
   },
   {
@@ -4048,6 +4048,22 @@
   },
   {
     "id": "deal-flipp-228",
+    "storeId": "family-dollar-myrtle",
+    "storeName": "Family Dollar",
+    "title": "Yoo-hoo Drinks or Mott's Juices",
+    "description": "",
+    "price": 1,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "beverages",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-29T05:00:00+00:00",
+    "validTo": "2026-12-06T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-229",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "TROPICANA PURE PREMIUM ORANGE JUICE",
@@ -4063,28 +4079,12 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-229",
+    "id": "deal-flipp-230",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "FLORIDA'S NATURAL PREMIUM ORANGE JUICE",
     "description": "",
     "price": 3.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "beverages",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-230",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "JUICY JUICE 100% JUICE",
-    "description": "",
-    "price": 7,
     "unit": "each",
     "originalPrice": null,
     "category": "beverages",
@@ -4112,18 +4112,18 @@
   },
   {
     "id": "deal-flipp-232",
-    "storeId": "family-dollar-myrtle",
-    "storeName": "Family Dollar",
-    "title": "Yoo-hoo Drinks or Mott's Juices",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "JUICY JUICE 100% JUICE",
     "description": "",
-    "price": 1,
+    "price": 7,
     "unit": "each",
     "originalPrice": null,
     "category": "beverages",
     "type": "weekly-flyer",
     "source": "flipp",
-    "validFrom": "2026-11-29T05:00:00+00:00",
-    "validTo": "2026-12-06T04:59:59+00:00",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
     "tags": []
   },
   {
@@ -4144,22 +4144,6 @@
   },
   {
     "id": "deal-flipp-234",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Tropicana Orange Juice",
-    "description": "",
-    "price": 6.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "canned",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-235",
     "storeId": "family-dollar-myrtle",
     "storeName": "Family Dollar",
     "title": "Good 2 Grow Juices",
@@ -4172,6 +4156,22 @@
     "source": "flipp",
     "validFrom": "2026-11-29T05:00:00+00:00",
     "validTo": "2026-12-06T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-235",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Tropicana Orange Juice",
+    "description": "",
+    "price": 6.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "canned",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
     "tags": []
   },
   {
@@ -4210,25 +4210,6 @@
     "id": "deal-flipp-238",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
-    "title": "APPLE & EVE 100% ORGANICS APPLE JUICE",
-    "description": "",
-    "price": 4.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "produce",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-11-27T05:00:00+00:00",
-    "validTo": "2026-12-04T04:59:59+00:00",
-    "tags": [
-      "apple",
-      "organic"
-    ]
-  },
-  {
-    "id": "deal-flipp-239",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
     "title": "APPLE & EVE 100% ORGANICS JUICE",
     "description": "",
     "price": 4.49,
@@ -4245,7 +4226,7 @@
     ]
   },
   {
-    "id": "deal-flipp-240",
+    "id": "deal-flipp-239",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "APPLE & EVE 100% ORGANIC JUICE",
@@ -4264,15 +4245,34 @@
     ]
   },
   {
+    "id": "deal-flipp-240",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "APPLE & EVE 100% ORGANICS APPLE JUICE",
+    "description": "",
+    "price": 4.49,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "produce",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-11-27T05:00:00+00:00",
+    "validTo": "2026-12-04T04:59:59+00:00",
+    "tags": [
+      "apple",
+      "organic"
+    ]
+  },
+  {
     "id": "deal-flipp-241",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
-    "title": "TROPICANA PURE PREMIUM ORANGE JUICE",
+    "title": "TREE RIPE PREMIUM ORANGE JUICE",
     "description": "",
-    "price": 7,
+    "price": 5.99,
     "unit": "each",
     "originalPrice": null,
-    "category": "canned",
+    "category": "beverages",
     "type": "weekly-flyer",
     "source": "flipp",
     "validFrom": "2026-11-27T05:00:00+00:00",
@@ -4283,12 +4283,12 @@
     "id": "deal-flipp-242",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
-    "title": "TREE RIPE PREMIUM ORANGE JUICE",
+    "title": "TROPICANA PURE PREMIUM ORANGE JUICE",
     "description": "",
-    "price": 5.99,
+    "price": 7,
     "unit": "each",
     "originalPrice": null,
-    "category": "beverages",
+    "category": "canned",
     "type": "weekly-flyer",
     "source": "flipp",
     "validFrom": "2026-11-27T05:00:00+00:00",
@@ -4377,11 +4377,11 @@
   },
   {
     "id": "deal-flipp-248",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Starbucks Iced Coffee",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "STARBUCKS ICED COFFEE",
     "description": "",
-    "price": 5.99,
+    "price": 6.99,
     "unit": "each",
     "originalPrice": null,
     "category": "beverages",
@@ -4393,11 +4393,11 @@
   },
   {
     "id": "deal-flipp-249",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "STARBUCKS ICED COFFEE",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Starbucks Iced Coffee",
     "description": "",
-    "price": 6.99,
+    "price": 5.99,
     "unit": "each",
     "originalPrice": null,
     "category": "beverages",
@@ -4427,7 +4427,7 @@
     "id": "deal-flipp-251",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
-    "title": "Lipton Kosher Soup Mix",
+    "title": "Campbell's Chunky or Protein Soup",
     "description": "",
     "price": 4,
     "unit": "each",
@@ -4443,7 +4443,7 @@
     "id": "deal-flipp-252",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
-    "title": "Campbell's Chunky or Protein Soup",
+    "title": "Lipton Kosher Soup Mix",
     "description": "",
     "price": 4,
     "unit": "each",
@@ -4457,8 +4457,8 @@
   },
   {
     "id": "deal-flipp-253",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "CAMPBELL'S CHUNKY SOUPS",
     "description": "",
     "price": 5,
@@ -4473,8 +4473,8 @@
   },
   {
     "id": "deal-flipp-254",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "CAMPBELL'S CHUNKY SOUPS",
     "description": "",
     "price": 5,
@@ -4565,8 +4565,8 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "rice"
     ]
@@ -4583,32 +4583,14 @@
     "category": "snacks",
     "type": "daily-deal",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "snacks"
     ]
   },
   {
     "id": "deal-target-circle-261",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Peanut Butter Sandwich Crackers - 8ct/10oz - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 2.19,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "butter"
-    ]
-  },
-  {
-    "id": "deal-target-circle-262",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Pringles Snack Cups Variety Pack Potato Crisps Chips - 12.9oz/18ct: Original, Cheddar, Onion, Sour C",
@@ -4619,33 +4601,15 @@
     "category": "produce",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "onion",
       "potato"
     ]
   },
   {
-    "id": "deal-target-circle-263",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Pirate&#39;s Booty Aged White Cheddar Cheese Puffs Snack Multipack - 5oz/10pk",
-    "description": "",
-    "price": 6.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-target-circle-264",
+    "id": "deal-target-circle-262",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "RITZ Fudge Covered Holiday Crackers - Limited Edition Party Snacks - 7.8oz",
@@ -4656,10 +4620,44 @@
     "category": "snacks",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "snacks"
+    ]
+  },
+  {
+    "id": "deal-target-circle-263",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Christmas White Frosted Holiday Mini Pretzels - 6oz - Favorite Day&#8482;",
+    "description": "select candy & snacks",
+    "price": 3,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "other",
+    "type": "coupon",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
+  },
+  {
+    "id": "deal-target-circle-264",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Rice Krispies Treats Holiday Snack Bar Minis - 12.4oz/32ct",
+    "description": "",
+    "price": 6.69,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "rice"
     ]
   },
   {
@@ -4674,8 +4672,8 @@
     "category": "bakery",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "rice",
       "bread"
@@ -4683,43 +4681,6 @@
   },
   {
     "id": "deal-target-circle-266",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Sea Salt Veggie Straws Avocado Oil Potato &#38; Vegetable Snack Multipack made with Avocado Oil  - 0",
-    "description": "",
-    "price": 7.69,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "produce",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "potato",
-      "oil"
-    ]
-  },
-  {
-    "id": "deal-target-circle-267",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Rice Krispies Treats Holiday Snack Bar Minis - 12.4oz/32ct",
-    "description": "",
-    "price": 6.69,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-target-circle-268",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Kellogg&#39;s Rice Krispies Treats Original Bars - 12.4oz/16ct",
@@ -4730,32 +4691,14 @@
     "category": "pantry",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "rice"
     ]
   },
   {
-    "id": "deal-target-circle-269",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Christmas Milk Chocolate Enrobed Holiday Pretzel Tree with Sprinkles - 6oz - Favorite Day&#8482;",
-    "description": "select candy & snacks",
-    "price": 3,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "coupon",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "milk"
-    ]
-  },
-  {
-    "id": "deal-target-circle-270",
+    "id": "deal-target-circle-267",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Mini Peanut Butter Filled Pretzels Multipack - 9ct - Good &#38; Gather&#8482;",
@@ -4766,14 +4709,33 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "butter"
     ]
   },
   {
-    "id": "deal-target-circle-271",
+    "id": "deal-target-circle-268",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Sea Salt Veggie Straws Avocado Oil Potato &#38; Vegetable Snack Multipack made with Avocado Oil  - 0",
+    "description": "",
+    "price": 7.69,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "produce",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "potato",
+      "oil"
+    ]
+  },
+  {
+    "id": "deal-target-circle-269",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Drizzilicious S&#39;mores Drizzled Mini Rice Cake - 4oz",
@@ -4784,14 +4746,30 @@
     "category": "pantry",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "rice"
     ]
   },
   {
-    "id": "deal-target-circle-272",
+    "id": "deal-target-circle-270",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Utz Holiday Shaped Pretzels Multipack - 17.5oz/35ct",
+    "description": "",
+    "price": 6.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "other",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
+  },
+  {
+    "id": "deal-target-circle-271",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Holiday Shaped Pretzel - 16oz - Good &#38; Gather&#8482;",
@@ -4802,12 +4780,12 @@
     "category": "other",
     "type": "coupon",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
-    "id": "deal-target-circle-273",
+    "id": "deal-target-circle-272",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Frito-Lay Variety Pack Fun Mix - 18ct: Cheddar, Barbecue, Honey, Onion, Sour Cream",
@@ -4818,14 +4796,14 @@
     "category": "produce",
     "type": "daily-deal",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "onion"
     ]
   },
   {
-    "id": "deal-target-circle-274",
+    "id": "deal-target-circle-273",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "LesserEvil Spaceballs Real Cheese Snack Pack Puffs - 6oz/10ct",
@@ -4836,14 +4814,14 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "cheese"
     ]
   },
   {
-    "id": "deal-target-circle-275",
+    "id": "deal-target-circle-274",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "MadeGood Chocolate Chip Organic Granola Bites - 4.25oz/5pk",
@@ -4854,11 +4832,27 @@
     "category": "snacks",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "organic"
     ]
+  },
+  {
+    "id": "deal-target-circle-275",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Goldfish Cheddar Crackers Snack Packs - 1oz/12ct: No Artificial Preservatives, No Artificial Flavors",
+    "description": "",
+    "price": 7.19,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "snacks",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
   },
   {
     "id": "deal-target-circle-276",
@@ -4872,46 +4866,12 @@
     "category": "snacks",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
     "id": "deal-target-circle-277",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Goldfish Cheddar Crackers Snack Packs - 1oz/12ct: No Artificial Preservatives, No Artificial Flavors",
-    "description": "",
-    "price": 7.19,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "snacks",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": []
-  },
-  {
-    "id": "deal-target-circle-278",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "RITZ Stacks Original Crackers Travel Snacks - 11.8oz",
-    "description": "Buy 2 for $7 cracker snack packs",
-    "price": 3.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "snacks",
-    "type": "coupon",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "snacks"
-    ]
-  },
-  {
-    "id": "deal-target-circle-279",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Frito-Lay Sunchips Mix Variety Pack - 18oz",
@@ -4922,46 +4882,28 @@
     "category": "snacks",
     "type": "daily-deal",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
-    "id": "deal-target-circle-280",
+    "id": "deal-target-circle-278",
     "storeId": "target-atlantic",
     "storeName": "Target",
-    "title": "Drizzilicious Strawberry Chocolatey Drizzled Mini Rice Cake - 4oz",
+    "title": "Sensible Portions Garden Veggie Holiday Trees Zesty Ranch Chips - 6oz",
     "description": "",
-    "price": 3.79,
+    "price": 3.99,
     "unit": "each",
     "originalPrice": null,
-    "category": "produce",
+    "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-target-circle-281",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Cheez-It Baked Classic Snack Mix - 10.5oz",
-    "description": "",
-    "price": 4.19,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "snacks",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
-    "id": "deal-target-circle-282",
+    "id": "deal-target-circle-279",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Frito Lay Variety Pack Doritos &#38; Cheetos Mix - 18ct",
@@ -4972,9 +4914,61 @@
     "category": "other",
     "type": "daily-deal",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
+  },
+  {
+    "id": "deal-target-circle-280",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Cheez-It Baked Classic Snack Mix - 10.5oz",
+    "description": "",
+    "price": 4.19,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "snacks",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
+  },
+  {
+    "id": "deal-target-circle-281",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Drizzilicious Birthday Cake Drizzled Mini Rice Cakes - 4oz: Gluten-Free, Vegan",
+    "description": "",
+    "price": 3.79,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-target-circle-282",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Drizzilicious Drizzled Mini Rice Cakes Birthday Cake Multipack - 7.4oz/10ct",
+    "description": "",
+    "price": 7.69,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "rice"
+    ]
   },
   {
     "id": "deal-target-circle-283",
@@ -4988,8 +4982,8 @@
     "category": "produce",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "apple"
     ]
@@ -5006,30 +5000,62 @@
     "category": "beverages",
     "type": "coupon",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
     "id": "deal-target-circle-285",
     "storeId": "target-atlantic",
     "storeName": "Target",
+    "title": "Poppi Cranberry Fizz Holiday Prebiotic Soda - 12 fl oz",
+    "description": "",
+    "price": 2.19,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "produce",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
+  },
+  {
+    "id": "deal-target-circle-286",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Waterloo Lemon-Lime Sparkling Water - 8pk/12 fl oz Cans",
+    "description": "",
+    "price": 4.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "canned",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
+  },
+  {
+    "id": "deal-target-circle-287",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
     "title": "BUBBL&#39;R Fruit Punch&#39;r Antioxidant Sparkling Water - 6pk/12 fl oz: Caffeinated",
     "description": "Buy 2 for $12 BUBBL'R antioxidant sparkling water",
-    "price": 6.69,
+    "price": 6.99,
     "unit": "each",
     "originalPrice": null,
     "category": "produce",
     "type": "coupon",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "fruit"
     ]
   },
   {
-    "id": "deal-target-circle-286",
+    "id": "deal-target-circle-288",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "S.Pellegrino&#160;Mineral&#160;Sparkling Water - 8pk/11.15 fl oz Cans: Sugar-Free, Caffeine-Free",
@@ -5040,14 +5066,14 @@
     "category": "canned",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "sugar"
     ]
   },
   {
-    "id": "deal-target-circle-287",
+    "id": "deal-target-circle-289",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Pulp Free 100% Orange Juice Not From Concentrate w/ Calcium &#38; Vitamin D - 52 fl oz - Good &#38; ",
@@ -5058,12 +5084,12 @@
     "category": "beverages",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
-    "id": "deal-target-circle-288",
+    "id": "deal-target-circle-290",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Sprite Soda - 10pk/7.5 fl oz Mini-Cans",
@@ -5074,12 +5100,28 @@
     "category": "canned",
     "type": "coupon",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
-    "id": "deal-target-circle-289",
+    "id": "deal-target-circle-291",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Purified Drinking Water - 24pk/8 fl oz Bottles - Good &#38; Gather&#8482;",
+    "description": "",
+    "price": 3.59,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "beverages",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
+  },
+  {
+    "id": "deal-target-circle-292",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Sprite Soda - 12pk/12 fl oz Cans",
@@ -5090,12 +5132,12 @@
     "category": "canned",
     "type": "coupon",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
-    "id": "deal-target-circle-290",
+    "id": "deal-target-circle-293",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Simply Lemonade with Strawberry Juice - 52 fl oz",
@@ -5106,12 +5148,12 @@
     "category": "produce",
     "type": "coupon",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
-    "id": "deal-target-circle-291",
+    "id": "deal-target-circle-294",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Orange Dreamsicle Naturally Flavored with Other Flavors Sparkling Water beverage - Market Pantry&#84",
@@ -5122,30 +5164,12 @@
     "category": "beverages",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
-    "id": "deal-target-circle-292",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Martinelli&#39;s Sparkling Cider - 4pk/8.4 fl oz Mini Glass Bottles: Caffeine-Free, No Added Sugar",
-    "description": "Was $6.99",
-    "price": 6.49,
-    "unit": "each",
-    "originalPrice": 6.99,
-    "category": "pantry",
-    "type": "daily-deal",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "sugar"
-    ]
-  },
-  {
-    "id": "deal-target-circle-293",
+    "id": "deal-target-circle-295",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Lemonade - 64 fl oz Bottle - Market Pantry&#8482;",
@@ -5156,12 +5180,12 @@
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
-    "id": "deal-target-circle-294",
+    "id": "deal-target-circle-296",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Simply Beverages Orange Pulp Free Juice - 46 fl oz: 100% Juice",
@@ -5172,80 +5196,66 @@
     "category": "beverages",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
-  },
-  {
-    "id": "deal-target-circle-295",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Martinelli&#39;s Gold Medal Sparkling Cider - 25.4 fl oz Glass Bottle: Certified Gluten-Free, No Add",
-    "description": "Buy 2 for $8 Martinelli's gold medal sparkling cider",
-    "price": 4.59,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "coupon",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "sugar"
-    ]
-  },
-  {
-    "id": "deal-target-circle-296",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Sanpellegrino Blood Orange Italian Soda with Real Fruit Juice - 6pk/11.15 fl oz Cans: Caffeine-Free,",
-    "description": "Buy 1 get 1 50% off Sanpellegrino beverages",
-    "price": 6.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "produce",
-    "type": "coupon",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "fruit"
-    ]
   },
   {
     "id": "deal-target-circle-297",
     "storeId": "target-atlantic",
     "storeName": "Target",
-    "title": "Poppi Cranberry Fizz Holiday Prebiotic Soda - 12 fl oz",
-    "description": "",
-    "price": 1.99,
+    "title": "Sanpellegrino Blood Orange Italian Soda with Real Fruit Juice - 6pk/11.15 fl oz Cans: Caffeine-Free,",
+    "description": "Buy 1 get 1 50% off Sanpellegrino beverages",
+    "price": 7.49,
     "unit": "each",
     "originalPrice": null,
     "category": "produce",
-    "type": "everyday-low",
+    "type": "coupon",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": []
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "fruit"
+    ]
   },
   {
     "id": "deal-target-circle-298",
     "storeId": "target-atlantic",
     "storeName": "Target",
-    "title": "Watermelon Lime Sparkling Water - 8pk/12 fl oz Cans - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 3.69,
+    "title": "Martinelli&#39;s Gold Medal Sparkling Cider - 25.4 fl oz Glass Bottle: Certified Gluten-Free, No Add",
+    "description": "Buy 2 for $8 Martinelli's gold medal sparkling cider",
+    "price": 4.29,
     "unit": "each",
     "originalPrice": null,
-    "category": "canned",
-    "type": "everyday-low",
+    "category": "pantry",
+    "type": "coupon",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": []
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "sugar"
+    ]
   },
   {
     "id": "deal-target-circle-299",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Martinelli&#39;s Sparkling Cider - 4pk/8.4 fl oz Mini Glass Bottles: Caffeine-Free, No Added Sugar",
+    "description": "Was $6.79",
+    "price": 6.49,
+    "unit": "each",
+    "originalPrice": 6.79,
+    "category": "pantry",
+    "type": "daily-deal",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "sugar"
+    ]
+  },
+  {
+    "id": "deal-target-circle-300",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Cold Pressed Passion Orange Guava Juice Beverage  - 12 fl oz - Good &#38; Gather&#8482;",
@@ -5256,28 +5266,46 @@
     "category": "beverages",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": []
-  },
-  {
-    "id": "deal-target-circle-300",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Strawberry Mango Sparkling Water - 8pk/12 fl oz Cans - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 3.69,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "produce",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
     "id": "deal-target-circle-301",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Watermelon Lime Sparkling Water - 8pk/12 fl oz Cans - Good &#38; Gather&#8482;",
+    "description": "",
+    "price": 3.69,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "canned",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
+  },
+  {
+    "id": "deal-target-circle-302",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Coca-Cola Zero Sugar Holiday Creamy Vanilla Soda - 12pk/12 fl oz cans: Sugar-Free",
+    "description": "Buy 3 for $20 select soda cans",
+    "price": 8.89,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "coupon",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "sugar"
+    ]
+  },
+  {
+    "id": "deal-target-circle-303",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "S.Pellegrino Mineral&#160;Sparkling Water&#160;Bottles - 6pk/16.9 fl oz",
@@ -5288,12 +5316,46 @@
     "category": "beverages",
     "type": "daily-deal",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
-    "id": "deal-target-circle-302",
+    "id": "deal-target-circle-304",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Strawberry Mango Sparkling Water - 8pk/12 fl oz Cans - Good &#38; Gather&#8482;",
+    "description": "",
+    "price": 3.69,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "produce",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
+  },
+  {
+    "id": "deal-target-circle-305",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Simply Apple Juice - 52 fl oz: Low Sodium, No Pulp, No Preservatives",
+    "description": "",
+    "price": 4.79,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "produce",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "apple"
+    ]
+  },
+  {
+    "id": "deal-target-circle-306",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Pomegranate Dragon Fruit Sparkling Water - 8pk/12 fl oz Cans - Good &#38; Gather&#8482;",
@@ -5304,76 +5366,8 @@
     "category": "produce",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "fruit"
-    ]
-  },
-  {
-    "id": "deal-target-circle-303",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Waterloo Cherry Limeade Sparkling Water - 8pk/12 fl oz Cans",
-    "description": "",
-    "price": 4.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "canned",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": []
-  },
-  {
-    "id": "deal-target-circle-304",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Simply Fruit Punch Juice Drink - 52 fl oz: Non-Caffeinated",
-    "description": "Buy 2 for $5 select Simply beverages",
-    "price": 2.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "produce",
-    "type": "coupon",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "fruit"
-    ]
-  },
-  {
-    "id": "deal-target-circle-305",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Topo Chico Sabores Lime Mint Sparkling Water - 8pk/12 fl oz Cans",
-    "description": "",
-    "price": 8.89,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "canned",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": []
-  },
-  {
-    "id": "deal-target-circle-306",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Capri Sun Pacific Cooler Mixed Fruit Juice Boxes - 10pk/6 fl oz Pouches: No Artificial Colors, No Ar",
-    "description": "Buy 1 get 1 50% off Capri Sun juice & flavored water",
-    "price": 3.69,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "produce",
-    "type": "coupon",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "fruit"
     ]
@@ -5390,8 +5384,8 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "cheese"
     ]
@@ -5408,33 +5402,14 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "cheese"
     ]
   },
   {
     "id": "deal-target-circle-309",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "1% Milkfat Low fat Small Curd Cottage Cheese - 24oz - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 2.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "milk",
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-target-circle-310",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Low-Moisture Part-Skim Mozzarella String Cheese - 12oz/12ct - Good &#38; Gather&#8482;",
@@ -5445,14 +5420,51 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "cheese"
     ]
   },
   {
+    "id": "deal-target-circle-310",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "1% Milkfat Low fat Small Curd Cottage Cheese - 24oz - Good &#38; Gather&#8482;",
+    "description": "",
+    "price": 2.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "milk",
+      "cheese"
+    ]
+  },
+  {
     "id": "deal-target-circle-311",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Fine Cut Sharp Cheddar Cheese - 8oz - Good &#38; Gather&#8482;",
+    "description": "",
+    "price": 1.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-target-circle-312",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Finely Shredded Mozzarella Cheese - 8oz - Good & Gather&#8482;",
@@ -5463,26 +5475,8 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-target-circle-312",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Colby Jack Cheese Sticks - 9oz/12ct - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 2.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "cheese"
     ]
@@ -5499,12 +5493,30 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
     "id": "deal-target-circle-314",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Colby Jack Cheese Sticks - 9oz/12ct - Good &#38; Gather&#8482;",
+    "description": "",
+    "price": 2.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-target-circle-315",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Pepper Jack Cheese - 8oz - Good & Gather&#8482;",
@@ -5515,27 +5527,11 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "cheese"
     ]
-  },
-  {
-    "id": "deal-target-circle-315",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Peppermint Whipped Dairy Topping - 13oz - Favorite Day&#8482;",
-    "description": "",
-    "price": 2.69,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": []
   },
   {
     "id": "deal-target-circle-316",
@@ -5549,8 +5545,8 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "bread"
     ]
@@ -5559,40 +5555,20 @@
     "id": "deal-target-circle-317",
     "storeId": "target-atlantic",
     "storeName": "Target",
-    "title": "Feta Cheese Crumbles - 6oz - Good &#38; Gather&#8482;",
+    "title": "Peppermint Whipped Dairy Topping - 13oz - Favorite Day&#8482;",
     "description": "",
-    "price": 3.89,
+    "price": 2.69,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "cheese"
-    ]
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
   },
   {
     "id": "deal-target-circle-318",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Fine Cut Sharp Cheddar Cheese - 8oz - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 1.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-target-circle-319",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Extra Creamy Whipped Dairy Topping - 13oz - Favorite Day&#8482;",
@@ -5603,30 +5579,30 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
-    "id": "deal-target-circle-320",
+    "id": "deal-target-circle-319",
     "storeId": "target-atlantic",
     "storeName": "Target",
-    "title": "Muenster Deli Sliced Cheese - 8oz/12 slices - Good &#38; Gather&#8482;",
+    "title": "Feta Cheese Crumbles - 6oz - Good &#38; Gather&#8482;",
     "description": "",
-    "price": 1.79,
+    "price": 3.89,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "cheese"
     ]
   },
   {
-    "id": "deal-target-circle-321",
+    "id": "deal-target-circle-320",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Shredded Mexican-Style Cheese - 8oz - Good &#38; Gather&#8482;",
@@ -5637,14 +5613,14 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "cheese"
     ]
   },
   {
-    "id": "deal-target-circle-322",
+    "id": "deal-target-circle-321",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Goat Cheese Crumble - Good &#38; Gather&#8482; 4oz",
@@ -5655,14 +5631,14 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "cheese"
     ]
   },
   {
-    "id": "deal-target-circle-323",
+    "id": "deal-target-circle-322",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Provolone Deli Sliced Cheese - 8oz/12 slices - Good &#38; Gather&#8482;",
@@ -5673,8 +5649,26 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-target-circle-323",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Muenster Deli Sliced Cheese - 8oz/12 slices - Good &#38; Gather&#8482;",
+    "description": "",
+    "price": 1.79,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "cheese"
     ]
@@ -5685,14 +5679,14 @@
     "storeName": "Target",
     "title": "Good Culture 2% Milkfat Simply Cottage Cheese - 5.3oz: Keto Certified, High Protein, No Preservative",
     "description": "",
-    "price": 1.99,
+    "price": 1.89,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "milk",
       "cheese"
@@ -5704,20 +5698,39 @@
     "storeName": "Target",
     "title": "Vitamin D Whole Milk - 1gal - Good &#38; Gather&#8482;",
     "description": "",
-    "price": 2.99,
+    "price": 5.19,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "milk"
     ]
   },
   {
     "id": "deal-target-circle-326",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "The Coconut Cult Organic Banana Cream Pie Coconut Yogurt - 4oz",
+    "description": "",
+    "price": 3.59,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "produce",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "banana",
+      "organic"
+    ]
+  },
+  {
+    "id": "deal-target-circle-327",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Cheddar &#38; Colby Jack Cheese &#38; Cracker Quick Bites - 4.5oz - Good &#38; Gather&#8482;",
@@ -5728,26 +5741,8 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-target-circle-327",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Strawberry Cream Cheese Spread - 8oz - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 1.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "produce",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "cheese"
     ]
@@ -5756,22 +5751,41 @@
     "id": "deal-target-circle-328",
     "storeId": "target-atlantic",
     "storeName": "Target",
-    "title": "Goat Cheese Log - Good &#38; Gather&#8482; 8oz",
+    "title": "4% Milkfat Small Curd Cottage Cheese - 24oz - Good &#38; Gather&#8482;",
     "description": "",
-    "price": 4.99,
+    "price": 2.99,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
+      "milk",
       "cheese"
     ]
   },
   {
     "id": "deal-target-circle-329",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "noosa Yoghurt Dulce de Leche Whole Milk Yogurt - 12g Protein - 8oz",
+    "description": "Buy 3 for $5 noosa yogurt",
+    "price": 2.19,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "coupon",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "milk"
+    ]
+  },
+  {
+    "id": "deal-target-circle-330",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Kraft Singles American Cheese Slices - No Artificial Flavors, Cow Milk  24ct /16oz",
@@ -5782,15 +5796,33 @@
     "category": "dairy",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "milk",
       "cheese"
     ]
   },
   {
-    "id": "deal-target-circle-330",
+    "id": "deal-target-circle-331",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Fresh USDA Choice Angus Beef Steak Strips - 14oz - Good &#38; Gather&#8482;",
+    "description": "",
+    "price": 12.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "beef"
+    ]
+  },
+  {
+    "id": "deal-target-circle-332",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Fresh Teriyaki Beef Sirloin Strips - 16oz - Good &#38; Gather&#8482;",
@@ -5801,32 +5833,33 @@
     "category": "meat",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "beef"
     ]
   },
   {
-    "id": "deal-target-circle-331",
+    "id": "deal-target-circle-333",
     "storeId": "target-atlantic",
     "storeName": "Target",
-    "title": "Shredded Rotisserie Seasoned Chicken - 12oz - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 6.49,
+    "title": "Fresh Organic 100% Grassfed 85/15 Ground Beef - 1lb - Good &#38; Gather&#8482;",
+    "description": "Buy 1 get 1 25% off Good & Gather™ & ButcherBox beef",
+    "price": 7.69,
     "unit": "each",
     "originalPrice": null,
     "category": "meat",
-    "type": "everyday-low",
+    "type": "coupon",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
-      "chicken"
+      "beef",
+      "organic"
     ]
   },
   {
-    "id": "deal-target-circle-332",
+    "id": "deal-target-circle-334",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "ButcherBox Grass Fed Beef Top Sirloin Steak - 12oz: B Corp Certified, Ketogenic, Paleo",
@@ -5837,14 +5870,14 @@
     "category": "meat",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "beef"
     ]
   },
   {
-    "id": "deal-target-circle-333",
+    "id": "deal-target-circle-335",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "No Antibiotics Ever Fresh Parmesan Chicken Breast Cutlets - 20oz/4ct - Good &#38; Gather&#8482;",
@@ -5855,32 +5888,14 @@
     "category": "meat",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "chicken"
     ]
   },
   {
-    "id": "deal-target-circle-334",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Fresh Bourbon Black Pepper Beef Sirloin Steak Tips - 13oz - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 13.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "beef"
-    ]
-  },
-  {
-    "id": "deal-target-circle-335",
+    "id": "deal-target-circle-336",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Beef Meatballs - Frozen - 26oz - Good &#38; Gather&#8482;",
@@ -5891,8 +5906,8 @@
     "category": "meat",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "beef",
       "frozen",
@@ -5900,7 +5915,7 @@
     ]
   },
   {
-    "id": "deal-target-circle-336",
+    "id": "deal-target-circle-337",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Fresh 93/7 Ground Beef Burger Patties - 1lb - Good &#38; Gather&#8482;",
@@ -5911,51 +5926,14 @@
     "category": "meat",
     "type": "coupon",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "beef"
     ]
   },
   {
-    "id": "deal-target-circle-337",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Hickory Smoked Spiral-Sliced Bone-In Uncured Ham - 7.5-10.5lbs - price per lb - Good &#38; Gather&#8",
-    "description": "",
-    "price": 1.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
     "id": "deal-target-circle-338",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Tyson All Natural Chicken Breast Patties - Frozen - 23oz",
-    "description": "",
-    "price": 6.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "chicken",
-      "frozen"
-    ]
-  },
-  {
-    "id": "deal-target-circle-339",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Fresh All Natural 93/7 Ground Beef - 1lb - Good &#38; Gather&#8482;",
@@ -5966,14 +5944,66 @@
     "category": "meat",
     "type": "coupon",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "beef"
+    ]
+  },
+  {
+    "id": "deal-target-circle-339",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "ButcherBox Grass Fed Beef Ribeye Steak - 10oz",
+    "description": "",
+    "price": 15.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "beef"
     ]
   },
   {
     "id": "deal-target-circle-340",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Hickory Smoked Spiral-Sliced Bone-In Uncured Ham - 7.5-10.5lbs - price per lb - Good &#38; Gather&#8",
+    "description": "",
+    "price": 1.49,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-target-circle-341",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Uncured Honey Ham Ultra-Thin Deli Slices - 9oz - Good &#38; Gather&#8482;",
+    "description": "",
+    "price": 3.59,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "other",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
+  },
+  {
+    "id": "deal-target-circle-342",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Fresh Boneless Center Pork Chop - price per lb - Good &#38; Gather&#8482;",
@@ -5984,47 +6014,11 @@
     "category": "meat",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "pork",
       "rice"
-    ]
-  },
-  {
-    "id": "deal-target-circle-341",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Andouille Chicken Sausage - 12oz - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 4.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "chicken"
-    ]
-  },
-  {
-    "id": "deal-target-circle-342",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Seasoned Pulled Pork in Bourbon Barbecue Sauce - 16oz - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 7.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "pork"
     ]
   },
   {
@@ -6039,8 +6033,8 @@
     "category": "meat",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "chicken"
     ]
@@ -6057,8 +6051,8 @@
     "category": "meat",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "chicken",
       "beef",
@@ -6071,22 +6065,39 @@
     "id": "deal-target-circle-345",
     "storeId": "target-atlantic",
     "storeName": "Target",
-    "title": "Shredded Chicken - 12oz - Good &#38; Gather&#8482;",
+    "title": "Fresh USDA Choice Angus Beef Stew Meat - 1lb - Good &#38; Gather&#8482;",
     "description": "",
-    "price": 6.49,
+    "price": 9.99,
     "unit": "each",
     "originalPrice": null,
     "category": "meat",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
-      "chicken"
+      "beef",
+      "meat"
     ]
   },
   {
     "id": "deal-target-circle-346",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Smoked Honey Turkey Breast Ultra-Thin Deli Slices - 9oz - Good &#38; Gather&#8482;",
+    "description": "",
+    "price": 3.59,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
+  },
+  {
+    "id": "deal-target-circle-347",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Fresh All Natural 93/7 Ground Beef - 2lbs - Good &#38; Gather&#8482;",
@@ -6097,32 +6108,69 @@
     "category": "meat",
     "type": "coupon",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "beef"
     ]
   },
   {
-    "id": "deal-target-circle-347",
+    "id": "deal-target-circle-348",
     "storeId": "target-atlantic",
     "storeName": "Target",
-    "title": "Tyson Seasoned Steakhouse Pork Griller Steak - 12oz",
+    "title": "Fresh Organic 100% Grassfed 90/10 Ground Beef - 1lb - Good &#38; Gather&#8482;",
+    "description": "Buy 1 get 1 25% off Good & Gather™ & ButcherBox beef",
+    "price": 8.19,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "coupon",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "beef",
+      "organic"
+    ]
+  },
+  {
+    "id": "deal-target-circle-349",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Fresh 73/27 Ground Beef - 1lb - Good &#38; Gather&#8482;",
+    "description": "Buy 1 get 1 25% off Good & Gather™ & ButcherBox beef",
+    "price": 6.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "coupon",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "beef"
+    ]
+  },
+  {
+    "id": "deal-target-circle-350",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Shredded Chicken - 12oz - Good &#38; Gather&#8482;",
     "description": "",
-    "price": 5,
+    "price": 6.49,
     "unit": "each",
     "originalPrice": null,
     "category": "meat",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
-      "pork"
+      "chicken"
     ]
   },
   {
-    "id": "deal-target-circle-348",
+    "id": "deal-target-circle-351",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Uncured Hard Salami Ultra-Thin Deli Slices - 7oz - Good &#38; Gather&#8482;",
@@ -6133,12 +6181,30 @@
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
-    "id": "deal-target-circle-349",
+    "id": "deal-target-circle-352",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Seasoned Pulled Pork in Bourbon Barbecue Sauce - 16oz - Good &#38; Gather&#8482;",
+    "description": "",
+    "price": 7.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "pork"
+    ]
+  },
+  {
+    "id": "deal-target-circle-353",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Fresh All Natural 85/15 Ground Beef - 1lb - Good &#38; Gather&#8482;",
@@ -6149,14 +6215,14 @@
     "category": "meat",
     "type": "coupon",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "beef"
     ]
   },
   {
-    "id": "deal-target-circle-350",
+    "id": "deal-target-circle-354",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Uncured Calabrese Salami Prosciutto Capocollo Tray - 6oz - Good &#38; Gather&#8482;",
@@ -6167,66 +6233,12 @@
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
-    "id": "deal-target-circle-351",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Just Bare Lightly Breaded Chicken Breast Fillets - 24oz",
-    "description": "",
-    "price": 10.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "chicken",
-      "bread"
-    ]
-  },
-  {
-    "id": "deal-target-circle-352",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Steakhouse Seasoned Beef Burger Patties - Frozen - 48oz/12ct - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 16.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "beef",
-      "frozen"
-    ]
-  },
-  {
-    "id": "deal-target-circle-353",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Hillshire Farm Ultra Thin Oven Roasted Turkey - 16oz",
-    "description": "",
-    "price": 6.89,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": []
-  },
-  {
-    "id": "deal-target-circle-354",
+    "id": "deal-target-circle-355",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Fresh Rainbow Bell Peppers 3ct - Good &#38; Gather&#8482;",
@@ -6237,24 +6249,8 @@
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": []
-  },
-  {
-    "id": "deal-target-circle-355",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Fresh English Cucumber - Each",
-    "description": "",
-    "price": 0.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "other",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
@@ -6269,8 +6265,8 @@
     "category": "produce",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "fruit"
     ]
@@ -6287,8 +6283,8 @@
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
@@ -6303,8 +6299,8 @@
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "organic"
     ]
@@ -6321,8 +6317,8 @@
     "category": "beverages",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
@@ -6337,8 +6333,8 @@
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
@@ -6347,30 +6343,30 @@
     "storeName": "Target",
     "title": "Fresh Sliced White Mushrooms - 8oz - Good &#38; Gather&#8482;",
     "description": "",
-    "price": 2.19,
+    "price": 1.99,
     "unit": "each",
     "originalPrice": null,
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
     "id": "deal-target-circle-362",
     "storeId": "target-atlantic",
     "storeName": "Target",
-    "title": "Fresh Celery Sticks - 20oz - Good &#38; Gather&#8482; (Packaging May Vary)",
+    "title": "Fresh Kid-Sized Bartlett Pears - 3lb Bag - Good &#38; Gather&#8482;",
     "description": "",
-    "price": 3.19,
+    "price": 5.19,
     "unit": "each",
     "originalPrice": null,
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
@@ -6385,8 +6381,8 @@
     "category": "produce",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "potato"
     ]
@@ -6395,54 +6391,20 @@
     "id": "deal-target-circle-364",
     "storeId": "target-atlantic",
     "storeName": "Target",
-    "title": "Fresh Lemon - each",
+    "title": "Fresh Celery Sticks - 20oz - Good &#38; Gather&#8482; (Packaging May Vary)",
     "description": "",
-    "price": 0.89,
+    "price": 3.19,
     "unit": "each",
     "originalPrice": null,
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
     "id": "deal-target-circle-365",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Fresh Premium Cherry Tomatoes - 10oz - Good &#38; Gather&#8482; (Packaging May Vary)",
-    "description": "",
-    "price": 2.59,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "produce",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "tomato"
-    ]
-  },
-  {
-    "id": "deal-target-circle-366",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Fresh Strawberries - 1lb",
-    "description": "",
-    "price": 4.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "other",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": []
-  },
-  {
-    "id": "deal-target-circle-367",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Fresh Organic Baby-Cut Carrots - 1lb - Good &#38; Gather&#8482;",
@@ -6453,14 +6415,64 @@
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "organic"
     ]
   },
   {
+    "id": "deal-target-circle-366",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Fresh Premium Cherry Tomatoes - 10oz - Good &#38; Gather&#8482; (Packaging May Vary)",
+    "description": "",
+    "price": 2.59,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "produce",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "tomato"
+    ]
+  },
+  {
+    "id": "deal-target-circle-367",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Fresh Strawberries - 1lb",
+    "description": "",
+    "price": 5.69,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "other",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
+  },
+  {
     "id": "deal-target-circle-368",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Fresh Lemon - each",
+    "description": "",
+    "price": 0.89,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "other",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
+  },
+  {
+    "id": "deal-target-circle-369",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "SUNSET Organic Mini Cucumbers - 1lb",
@@ -6471,46 +6483,14 @@
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "organic"
     ]
   },
   {
-    "id": "deal-target-circle-369",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Fresh Kid-Sized Bartlett Pears - 3lb Bag - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 3.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "other",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": []
-  },
-  {
     "id": "deal-target-circle-370",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Fresh Romaine Hearts - 3ct/22oz - Good &#38; Gather&#8482;",
-    "description": "",
-    "price": 3.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "other",
-    "type": "everyday-low",
-    "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": []
-  },
-  {
-    "id": "deal-target-circle-371",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Fresh Jalapenos - 10oz - Good &#38; Gather&#8482;",
@@ -6521,8 +6501,24 @@
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
+  },
+  {
+    "id": "deal-target-circle-371",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Fresh Romaine Hearts - 3ct/22oz - Good &#38; Gather&#8482;",
+    "description": "",
+    "price": 3.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "other",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
@@ -6531,31 +6527,33 @@
     "storeName": "Target",
     "title": "Extra Large Bi-Color Seedless Grapes - 2lb",
     "description": "",
-    "price": 5.89,
+    "price": 5.29,
     "unit": "each",
     "originalPrice": null,
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
     "id": "deal-target-circle-373",
     "storeId": "target-atlantic",
     "storeName": "Target",
-    "title": "Fresh Broccoli Florets - 12oz - Good &#38; Gather&#8482;",
+    "title": "Fresh Organic Zucchini - 2ct",
     "description": "",
-    "price": 2.79,
+    "price": 3.19,
     "unit": "each",
     "originalPrice": null,
-    "category": "produce",
+    "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": []
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "organic"
+    ]
   },
   {
     "id": "deal-target-circle-374",
@@ -6569,27 +6567,25 @@
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
     "id": "deal-target-circle-375",
     "storeId": "target-atlantic",
     "storeName": "Target",
-    "title": "Fresh Idaho Russet Potatoes - 5lbs - (Brand May Vary)",
+    "title": "Fresh Broccoli Florets - 12oz - Good &#38; Gather&#8482;",
     "description": "",
-    "price": 2.49,
+    "price": 2.79,
     "unit": "each",
     "originalPrice": null,
     "category": "produce",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
-    "tags": [
-      "potato"
-    ]
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": []
   },
   {
     "id": "deal-target-circle-376",
@@ -6597,14 +6593,14 @@
     "storeName": "Target",
     "title": "Fresh Brussels Sprouts - 12oz - Good &#38; Gather&#8482;",
     "description": "",
-    "price": 3.99,
+    "price": 3.79,
     "unit": "each",
     "originalPrice": null,
     "category": "other",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": []
   },
   {
@@ -6619,11 +6615,29 @@
     "category": "produce",
     "type": "everyday-low",
     "source": "target-circle",
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-01",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
     "tags": [
       "banana",
       "organic"
+    ]
+  },
+  {
+    "id": "deal-target-circle-378",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Fresh Idaho Russet Potatoes - 5lbs - (Brand May Vary)",
+    "description": "",
+    "price": 2.59,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "produce",
+    "type": "everyday-low",
+    "source": "target-circle",
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-03",
+    "tags": [
+      "potato"
     ]
   }
 ]
