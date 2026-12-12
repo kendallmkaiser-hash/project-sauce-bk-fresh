@@ -19,12 +19,12 @@
   },
   {
     "id": "deal-flipp-2",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "CHICKEN MEATBALLS",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "COOKIN' GOOD WHOLE ROASTING CHICKEN",
     "description": "",
-    "price": 5.99,
-    "unit": "each",
+    "price": 1.39,
+    "unit": "per lb",
     "originalPrice": null,
     "category": "meat",
     "type": "weekly-flyer",
@@ -32,12 +32,29 @@
     "validFrom": "2026-12-11T05:00:00+00:00",
     "validTo": "2026-12-18T04:59:59+00:00",
     "tags": [
-      "chicken",
-      "meat"
+      "chicken"
     ]
   },
   {
     "id": "deal-flipp-3",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "COOKIN' GOOD WHOLE ROASTING CHICKEN",
+    "description": "",
+    "price": 1.39,
+    "unit": "per lb",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "chicken"
+    ]
+  },
+  {
+    "id": "deal-flipp-4",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "CHICKEN MEATBALLS",
@@ -56,7 +73,26 @@
     ]
   },
   {
-    "id": "deal-flipp-4",
+    "id": "deal-flipp-5",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "CHICKEN MEATBALLS",
+    "description": "",
+    "price": 5.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "chicken",
+      "meat"
+    ]
+  },
+  {
+    "id": "deal-flipp-6",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "TYSON CHICKEN",
@@ -74,25 +110,7 @@
     ]
   },
   {
-    "id": "deal-flipp-5",
-    "storeId": "pioneer-columbus",
-    "storeName": "Pioneer Supermarket",
-    "title": "Fresh Chicken Livers",
-    "description": "",
-    "price": 1.49,
-    "unit": "per lb",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-07T05:00:00+00:00",
-    "validTo": "2026-12-14T04:59:59+00:00",
-    "tags": [
-      "chicken"
-    ]
-  },
-  {
-    "id": "deal-flipp-6",
+    "id": "deal-flipp-7",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "PERDUE CHICKEN DRUMSTICKS",
@@ -110,37 +128,19 @@
     ]
   },
   {
-    "id": "deal-flipp-7",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "COOKIN' GOOD WHOLE ROASTING CHICKEN",
-    "description": "",
-    "price": 1.39,
-    "unit": "per lb",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "chicken"
-    ]
-  },
-  {
     "id": "deal-flipp-8",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "COOKIN' GOOD WHOLE ROASTING CHICKEN",
+    "storeId": "pioneer-columbus",
+    "storeName": "Pioneer Supermarket",
+    "title": "Fresh Chicken Livers",
     "description": "",
-    "price": 1.39,
+    "price": 1.49,
     "unit": "per lb",
     "originalPrice": null,
     "category": "meat",
     "type": "weekly-flyer",
     "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
+    "validFrom": "2026-12-07T05:00:00+00:00",
+    "validTo": "2026-12-14T04:59:59+00:00",
     "tags": [
       "chicken"
     ]
@@ -363,8 +363,8 @@
   },
   {
     "id": "deal-flipp-21",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "PERDUE CHICKEN SHORT CUTS",
     "description": "",
     "price": 7,
@@ -399,8 +399,8 @@
   },
   {
     "id": "deal-flipp-23",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "PERDUE CHICKEN SHORT CUTS",
     "description": "",
     "price": 7,
@@ -471,6 +471,25 @@
   },
   {
     "id": "deal-flipp-27",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "BUMBLE BEE In Oil or Water • SOLID WHITE TUNA • CHICKEN BREAST",
+    "description": "",
+    "price": 4.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "chicken",
+      "oil"
+    ]
+  },
+  {
+    "id": "deal-flipp-28",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "FULLY COOKED CHICKEN OR TURKEY ENTREES w/GRAVY",
@@ -488,7 +507,7 @@
     ]
   },
   {
-    "id": "deal-flipp-28",
+    "id": "deal-flipp-29",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "8-Piece Dark Meat Fried Chicken",
@@ -507,7 +526,7 @@
     ]
   },
   {
-    "id": "deal-flipp-29",
+    "id": "deal-flipp-30",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "BUMBLE BEE • SOLID WHITE TUNA • CHICKEN BREAST",
@@ -522,25 +541,6 @@
     "validTo": "2026-12-18T04:59:59+00:00",
     "tags": [
       "chicken"
-    ]
-  },
-  {
-    "id": "deal-flipp-30",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "BUMBLE BEE In Oil or Water • SOLID WHITE TUNA • CHICKEN BREAST",
-    "description": "",
-    "price": 4.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "chicken",
-      "oil"
     ]
   },
   {
@@ -712,7 +712,7 @@
     "id": "deal-flipp-40",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
-    "title": "BALL PARK BEEF FRANKS",
+    "title": "SABRETT BEEF COCKTAIL FRANKS",
     "description": "",
     "price": 6.99,
     "unit": "each",
@@ -730,7 +730,7 @@
     "id": "deal-flipp-41",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
-    "title": "SABRETT BEEF COCKTAIL FRANKS",
+    "title": "BALL PARK BEEF FRANKS",
     "description": "",
     "price": 6.99,
     "unit": "each",
@@ -746,24 +746,42 @@
   },
   {
     "id": "deal-flipp-42",
-    "storeId": "pioneer-columbus",
-    "storeName": "Pioneer Supermarket",
-    "title": "USDA Choice, Bone-In Beef Shanks for Soup",
+    "storeId": "aldi-downtown",
+    "storeName": "ALDI",
+    "title": "Fresh USDA Choice Whole Beef Tenderloin",
     "description": "",
-    "price": 5.99,
+    "price": 12.99,
     "unit": "per lb",
     "originalPrice": null,
     "category": "meat",
     "type": "weekly-flyer",
     "source": "flipp",
-    "validFrom": "2026-12-07T05:00:00+00:00",
-    "validTo": "2026-12-14T04:59:59+00:00",
+    "validFrom": "2026-12-09T05:00:00+00:00",
+    "validTo": "2026-12-16T04:59:59+00:00",
     "tags": [
       "beef"
     ]
   },
   {
     "id": "deal-flipp-43",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "GROUND BEEF",
+    "description": "",
+    "price": 7.99,
+    "unit": "per lb",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "beef"
+    ]
+  },
+  {
+    "id": "deal-flipp-44",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "GROUND BEEF",
@@ -781,43 +799,7 @@
     ]
   },
   {
-    "id": "deal-flipp-44",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "GROUND BEEF",
-    "description": "",
-    "price": 7.99,
-    "unit": "per lb",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "beef"
-    ]
-  },
-  {
     "id": "deal-flipp-45",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "BEEF BURGERS",
-    "description": "",
-    "price": 11.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "beef"
-    ]
-  },
-  {
-    "id": "deal-flipp-46",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "BEEF SLIDERS",
@@ -835,7 +817,43 @@
     ]
   },
   {
+    "id": "deal-flipp-46",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "BEEF BURGERS",
+    "description": "",
+    "price": 11.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "beef"
+    ]
+  },
+  {
     "id": "deal-flipp-47",
+    "storeId": "pioneer-columbus",
+    "storeName": "Pioneer Supermarket",
+    "title": "USDA Choice, Bone-In Beef Shanks for Soup",
+    "description": "",
+    "price": 5.99,
+    "unit": "per lb",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-07T05:00:00+00:00",
+    "validTo": "2026-12-14T04:59:59+00:00",
+    "tags": [
+      "beef"
+    ]
+  },
+  {
+    "id": "deal-flipp-48",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "GRASS FED BEEF SLIDERS",
@@ -853,7 +871,7 @@
     ]
   },
   {
-    "id": "deal-flipp-48",
+    "id": "deal-flipp-49",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "U.S.D.A. Choice Beef RUMP ROAST",
@@ -866,24 +884,6 @@
     "source": "flipp",
     "validFrom": "2026-12-11T05:00:00+00:00",
     "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "beef"
-    ]
-  },
-  {
-    "id": "deal-flipp-49",
-    "storeId": "aldi-downtown",
-    "storeName": "ALDI",
-    "title": "Fresh USDA Choice Whole Beef Tenderloin",
-    "description": "",
-    "price": 12.99,
-    "unit": "per lb",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-09T05:00:00+00:00",
-    "validTo": "2026-12-16T04:59:59+00:00",
     "tags": [
       "beef"
     ]
@@ -909,24 +909,6 @@
   },
   {
     "id": "deal-flipp-51",
-    "storeId": "pioneer-columbus",
-    "storeName": "Pioneer Supermarket",
-    "title": "USDA Choice Beef Oven-Ready Eye Round Roast",
-    "description": "",
-    "price": 5.99,
-    "unit": "per lb",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-07T05:00:00+00:00",
-    "validTo": "2026-12-14T04:59:59+00:00",
-    "tags": [
-      "beef"
-    ]
-  },
-  {
-    "id": "deal-flipp-52",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Heritage Ribeye Beef Shaved Steak",
@@ -939,6 +921,24 @@
     "source": "flipp",
     "validFrom": "2026-12-11T05:00:00+00:00",
     "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "beef"
+    ]
+  },
+  {
+    "id": "deal-flipp-52",
+    "storeId": "pioneer-columbus",
+    "storeName": "Pioneer Supermarket",
+    "title": "USDA Choice Beef Oven-Ready Eye Round Roast",
+    "description": "",
+    "price": 5.99,
+    "unit": "per lb",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-07T05:00:00+00:00",
+    "validTo": "2026-12-14T04:59:59+00:00",
     "tags": [
       "beef"
     ]
@@ -999,24 +999,6 @@
   },
   {
     "id": "deal-flipp-56",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "LIBBY'S CORNED BEEF HASH",
-    "description": "",
-    "price": 3.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "beef"
-    ]
-  },
-  {
-    "id": "deal-flipp-57",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "LIBBY'S CORNED BEEF HASH",
@@ -1034,12 +1016,12 @@
     ]
   },
   {
-    "id": "deal-flipp-58",
+    "id": "deal-flipp-57",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
-    "title": "SMOKED PORK HOCKS",
+    "title": "LIBBY'S CORNED BEEF HASH",
     "description": "",
-    "price": 2.69,
+    "price": 3.99,
     "unit": "each",
     "originalPrice": null,
     "category": "meat",
@@ -1048,11 +1030,11 @@
     "validFrom": "2026-12-11T05:00:00+00:00",
     "validTo": "2026-12-18T04:59:59+00:00",
     "tags": [
-      "pork"
+      "beef"
     ]
   },
   {
-    "id": "deal-flipp-59",
+    "id": "deal-flipp-58",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "SMOKED PORK HOCKS",
@@ -1070,9 +1052,27 @@
     ]
   },
   {
+    "id": "deal-flipp-59",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "SMOKED PORK HOCKS",
+    "description": "",
+    "price": 2.69,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "pork"
+    ]
+  },
+  {
     "id": "deal-flipp-60",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "CURLY'S BBQ PULLED PORK",
     "description": "",
     "price": 5.99,
@@ -1089,8 +1089,8 @@
   },
   {
     "id": "deal-flipp-61",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "CURLY'S BBQ PULLED PORK",
     "description": "",
     "price": 5.99,
@@ -1144,6 +1144,24 @@
   },
   {
     "id": "deal-flipp-64",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "WHOLE SLICED PORK SHOULDER",
+    "description": "",
+    "price": 1.59,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "pork"
+    ]
+  },
+  {
+    "id": "deal-flipp-65",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "WHOLE PORK SHOULDER",
@@ -1161,7 +1179,7 @@
     ]
   },
   {
-    "id": "deal-flipp-65",
+    "id": "deal-flipp-66",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "PORK FOR STEW",
@@ -1179,30 +1197,12 @@
     ]
   },
   {
-    "id": "deal-flipp-66",
+    "id": "deal-flipp-67",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "PORK FOR STEW",
     "description": "",
     "price": 2.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "pork"
-    ]
-  },
-  {
-    "id": "deal-flipp-67",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "WHOLE SLICED PORK SHOULDER",
-    "description": "",
-    "price": 1.59,
     "unit": "each",
     "originalPrice": null,
     "category": "meat",
@@ -1288,8 +1288,8 @@
   },
   {
     "id": "deal-flipp-72",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "BONELESS PORK CHOPS",
     "description": "",
     "price": 2.99,
@@ -1306,8 +1306,8 @@
   },
   {
     "id": "deal-flipp-73",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "BONELESS PORK CHOPS",
     "description": "",
     "price": 2.99,
@@ -1432,8 +1432,8 @@
   },
   {
     "id": "deal-flipp-80",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "THIN SLICED BONELESS PORK CHOPS",
     "description": "",
     "price": 3.89,
@@ -1450,8 +1450,8 @@
   },
   {
     "id": "deal-flipp-81",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "THIN SLICED BONELESS PORK CHOPS",
     "description": "",
     "price": 3.89,
@@ -1542,11 +1542,11 @@
   },
   {
     "id": "deal-flipp-86",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "KRASDALE RICE",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "CAROLINA JASMINE RICE",
     "description": "",
-    "price": 9.99,
+    "price": 4.29,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -1560,11 +1560,11 @@
   },
   {
     "id": "deal-flipp-87",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "SUCCESS BOIL-IN-BAG RICE",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "CAROLINA JASMINE RICE",
     "description": "",
-    "price": 2.99,
+    "price": 9.49,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -1573,247 +1573,11 @@
     "validFrom": "2026-12-11T05:00:00+00:00",
     "validTo": "2026-12-18T04:59:59+00:00",
     "tags": [
-      "rice",
-      "oil"
+      "rice"
     ]
   },
   {
     "id": "deal-flipp-88",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "SUCCESS BOIL-IN-BAG RICE",
-    "description": "",
-    "price": 2.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "rice",
-      "oil"
-    ]
-  },
-  {
-    "id": "deal-flipp-89",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "CAROLINA JASMINE RICE",
-    "description": "",
-    "price": 4.29,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-flipp-90",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "CAROLINA JASMINE RICE",
-    "description": "",
-    "price": 4.29,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-flipp-91",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Minute or Success Rice",
-    "description": "",
-    "price": 5,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-flipp-92",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "GOYA YELLOW RICE",
-    "description": "",
-    "price": 4.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-flipp-93",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "GOYA YELLOW RICE",
-    "description": "",
-    "price": 4.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-flipp-94",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "CAROLINA BASMATI RICE",
-    "description": "",
-    "price": 12.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-flipp-95",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "CAROLINA BASMATI RICE",
-    "description": "",
-    "price": 12.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-flipp-96",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "GOYA JASMINE RICE",
-    "description": "",
-    "price": 8.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-flipp-97",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Carolina Basmati Rice",
-    "description": "",
-    "price": 8.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-flipp-98",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "GOYA JASMINE RICE",
-    "description": "",
-    "price": 8.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-flipp-99",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "BEN'S ORIGINAL WHITE RICE",
-    "description": "",
-    "price": 14.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-flipp-100",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "Long Grain BEN'S ORIGINAL WHITE RICE",
-    "description": "",
-    "price": 14.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "rice"
-    ]
-  },
-  {
-    "id": "deal-flipp-101",
     "storeId": "pioneer-columbus",
     "storeName": "Pioneer Supermarket",
     "title": "Carolina Jasmine Rice",
@@ -1831,7 +1595,25 @@
     ]
   },
   {
-    "id": "deal-flipp-102",
+    "id": "deal-flipp-89",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "KRASDALE RICE",
+    "description": "",
+    "price": 9.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-flipp-90",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Birds Eye Steamfresh Vegetables, Riced Cauliflower, Microwave Roasters or Power Blends",
@@ -1850,12 +1632,230 @@
     ]
   },
   {
-    "id": "deal-flipp-103",
+    "id": "deal-flipp-91",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "SUCCESS BOIL-IN-BAG RICE",
+    "description": "",
+    "price": 2.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "rice",
+      "oil"
+    ]
+  },
+  {
+    "id": "deal-flipp-92",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "SUCCESS BOIL-IN-BAG RICE",
+    "description": "",
+    "price": 2.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "rice",
+      "oil"
+    ]
+  },
+  {
+    "id": "deal-flipp-93",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Minute or Success Rice",
+    "description": "",
+    "price": 5,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-flipp-94",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "GOYA YELLOW RICE",
+    "description": "",
+    "price": 4.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-flipp-95",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "GOYA YELLOW RICE",
+    "description": "",
+    "price": 4.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-flipp-96",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "CAROLINA BASMATI RICE",
+    "description": "",
+    "price": 12.49,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-flipp-97",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "CAROLINA BASMATI RICE",
+    "description": "",
+    "price": 12.49,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-flipp-98",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "GOYA JASMINE RICE",
+    "description": "",
+    "price": 8.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-flipp-99",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "GOYA JASMINE RICE",
+    "description": "",
+    "price": 8.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-flipp-100",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Carolina Basmati Rice",
+    "description": "",
+    "price": 8.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-flipp-101",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "BEN'S ORIGINAL WHITE RICE",
+    "description": "",
+    "price": 14.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-flipp-102",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Ben's Original Long Grain Rice",
     "description": "",
     "price": 6.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "rice"
+    ]
+  },
+  {
+    "id": "deal-flipp-103",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "Long Grain BEN'S ORIGINAL WHITE RICE",
+    "description": "",
+    "price": 14.99,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -1979,9 +1979,9 @@
   },
   {
     "id": "deal-flipp-110",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Barilla Baking Pasta",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "SAN GIORGIO PASTA",
     "description": "",
     "price": 5,
     "unit": "each",
@@ -1997,9 +1997,9 @@
   },
   {
     "id": "deal-flipp-111",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "SAN GIORGIO PASTA",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Barilla Baking Pasta",
     "description": "",
     "price": 5,
     "unit": "each",
@@ -2087,6 +2087,24 @@
   },
   {
     "id": "deal-flipp-116",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "BOB EVANS BETTER'N EGGS",
+    "description": "",
+    "price": 5.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "eggs"
+    ]
+  },
+  {
+    "id": "deal-flipp-117",
     "storeId": "pioneer-columbus",
     "storeName": "Pioneer Supermarket",
     "title": "Nellie's Free Range Eggs",
@@ -2104,7 +2122,7 @@
     ]
   },
   {
-    "id": "deal-flipp-117",
+    "id": "deal-flipp-118",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "NELLIE'S FREE RANGE LARGE EGGS",
@@ -2122,7 +2140,7 @@
     ]
   },
   {
-    "id": "deal-flipp-118",
+    "id": "deal-flipp-119",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "EGG BEATERS",
@@ -2136,24 +2154,6 @@
     "validFrom": "2026-12-11T05:00:00+00:00",
     "validTo": "2026-12-18T04:59:59+00:00",
     "tags": []
-  },
-  {
-    "id": "deal-flipp-119",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "BOB EVANS BETTER'N EGGS",
-    "description": "",
-    "price": 5.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "eggs"
-    ]
   },
   {
     "id": "deal-flipp-120",
@@ -2228,24 +2228,6 @@
   },
   {
     "id": "deal-flipp-124",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "FAIR LIFE MILK",
-    "description": "",
-    "price": 5.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "milk"
-    ]
-  },
-  {
-    "id": "deal-flipp-125",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "STONYFIELD ORGANIC MILK",
@@ -2261,6 +2243,24 @@
     "tags": [
       "milk",
       "organic"
+    ]
+  },
+  {
+    "id": "deal-flipp-125",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "FAIR LIFE MILK",
+    "description": "",
+    "price": 5.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "milk"
     ]
   },
   {
@@ -2302,11 +2302,11 @@
   },
   {
     "id": "deal-flipp-128",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "DUNCAN HINES • CAKE MIX 15.25 Oz. Boxes Milk Chocolate, Fudge or Chewy Fudge • BROWNIE MIX 18-18.3 Oz. Box",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Goya Cream of Coconut or Coconut Milk",
     "description": "",
-    "price": 3,
+    "price": 2.79,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
@@ -2320,11 +2320,11 @@
   },
   {
     "id": "deal-flipp-129",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Goya Cream of Coconut or Coconut Milk",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "DUNCAN HINES • CAKE MIX 15.25 Oz. Boxes Milk Chocolate, Fudge or Chewy Fudge • BROWNIE MIX 18-18.3 Oz. Box",
     "description": "",
-    "price": 2.79,
+    "price": 3,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
@@ -2356,8 +2356,8 @@
   },
   {
     "id": "deal-flipp-131",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "MAGNOLIA SWEETENED CONDENSED MILK",
     "description": "",
     "price": 1.99,
@@ -2374,8 +2374,8 @@
   },
   {
     "id": "deal-flipp-132",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "MAGNOLIA SWEETENED CONDENSED MILK",
     "description": "",
     "price": 1.99,
@@ -2554,11 +2554,11 @@
   },
   {
     "id": "deal-flipp-142",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "KRASDALE GIANT WHITE BREAD",
-    "description": "",
-    "price": 1.99,
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Nature's Own Bread",
+    "description": "SALE",
+    "price": 3.99,
     "unit": "each",
     "originalPrice": null,
     "category": "bakery",
@@ -2592,9 +2592,9 @@
     "id": "deal-flipp-144",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
-    "title": "NATURE'S OWN 100% WHOLE WHEAT BREAD",
+    "title": "KRASDALE GIANT WHITE BREAD",
     "description": "",
-    "price": 3.99,
+    "price": 1.99,
     "unit": "each",
     "originalPrice": null,
     "category": "bakery",
@@ -2608,8 +2608,8 @@
   },
   {
     "id": "deal-flipp-145",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "NATURE'S OWN 100% WHOLE WHEAT BREAD",
     "description": "",
     "price": 3.99,
@@ -2626,10 +2626,10 @@
   },
   {
     "id": "deal-flipp-146",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Nature's Own Bread",
-    "description": "SALE",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "NATURE'S OWN 100% WHOLE WHEAT BREAD",
+    "description": "",
     "price": 3.99,
     "unit": "each",
     "originalPrice": null,
@@ -2680,11 +2680,11 @@
   },
   {
     "id": "deal-flipp-149",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "OROWEAT COUNTRY BREAD",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Stop & Shop Raisin Bread",
     "description": "",
-    "price": 3.99,
+    "price": 3.29,
     "unit": "each",
     "originalPrice": null,
     "category": "bakery",
@@ -2716,11 +2716,11 @@
   },
   {
     "id": "deal-flipp-151",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Stop & Shop Raisin Bread",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "OROWEAT COUNTRY BREAD",
     "description": "",
-    "price": 3.29,
+    "price": 3.99,
     "unit": "each",
     "originalPrice": null,
     "category": "bakery",
@@ -2734,8 +2734,8 @@
   },
   {
     "id": "deal-flipp-152",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
     "title": "SARA LEE ARTESANO BREAD",
     "description": "",
     "price": 3.99,
@@ -2752,8 +2752,8 @@
   },
   {
     "id": "deal-flipp-153",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "SARA LEE ARTESANO BREAD",
     "description": "",
     "price": 3.99,
@@ -3213,6 +3213,24 @@
   },
   {
     "id": "deal-flipp-179",
+    "storeId": "family-dollar-myrtle",
+    "storeName": "Family Dollar",
+    "title": "General Mills Cereals",
+    "description": "",
+    "price": 4,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-13T05:00:00+00:00",
+    "validTo": "2026-12-20T04:59:59+00:00",
+    "tags": [
+      "cereal"
+    ]
+  },
+  {
+    "id": "deal-flipp-180",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Kellogg's Large Size Cereal",
@@ -3230,7 +3248,7 @@
     ]
   },
   {
-    "id": "deal-flipp-180",
+    "id": "deal-flipp-181",
     "storeId": "pioneer-columbus",
     "storeName": "Pioneer Supermarket",
     "title": "General Mills Original Cheerios Cereal",
@@ -3248,43 +3266,7 @@
     ]
   },
   {
-    "id": "deal-flipp-181",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "CREAM OF WHEAT QUICK CEREAL",
-    "description": "",
-    "price": 3.69,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "cereal"
-    ]
-  },
-  {
     "id": "deal-flipp-182",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "CREAM OF WHEAT INSTANT CEREAL",
-    "description": "",
-    "price": 5.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "cereal"
-    ]
-  },
-  {
-    "id": "deal-flipp-183",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "CREAM OF WHEAT HOT CEREAL",
@@ -3302,7 +3284,43 @@
     ]
   },
   {
+    "id": "deal-flipp-183",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "CREAM OF WHEAT INSTANT CEREAL",
+    "description": "",
+    "price": 5.49,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "cereal"
+    ]
+  },
+  {
     "id": "deal-flipp-184",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "CREAM OF WHEAT QUICK CEREAL",
+    "description": "",
+    "price": 3.69,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "cereal"
+    ]
+  },
+  {
+    "id": "deal-flipp-185",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "CREAM OF WHEAT QUICK HOT CEREAL",
@@ -3320,7 +3338,7 @@
     ]
   },
   {
-    "id": "deal-flipp-185",
+    "id": "deal-flipp-186",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Select Folgers canned coffee",
@@ -3338,7 +3356,7 @@
     ]
   },
   {
-    "id": "deal-flipp-186",
+    "id": "deal-flipp-187",
     "storeId": "family-dollar-myrtle",
     "storeName": "Family Dollar",
     "title": "Play-Doh Single Can",
@@ -3354,7 +3372,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-187",
+    "id": "deal-flipp-188",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Select Healthy Choice & Marie Callender's frozen meals",
@@ -3372,7 +3390,7 @@
     ]
   },
   {
-    "id": "deal-flipp-188",
+    "id": "deal-flipp-189",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Good & Gather Signature frozen wood-fired pizza",
@@ -3390,7 +3408,7 @@
     ]
   },
   {
-    "id": "deal-flipp-189",
+    "id": "deal-flipp-190",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Frozen Whole Turkey Breast",
@@ -3408,7 +3426,7 @@
     ]
   },
   {
-    "id": "deal-flipp-190",
+    "id": "deal-flipp-191",
     "storeId": "aldi-downtown",
     "storeName": "ALDI",
     "title": "Season's Choice Frozen Broccoli",
@@ -3426,7 +3444,7 @@
     ]
   },
   {
-    "id": "deal-flipp-191",
+    "id": "deal-flipp-192",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "KEMPS FROZEN YOGURT",
@@ -3444,7 +3462,7 @@
     ]
   },
   {
-    "id": "deal-flipp-192",
+    "id": "deal-flipp-193",
     "storeId": "aldi-downtown",
     "storeName": "ALDI",
     "title": "Season's Choice Frozen Blueberries",
@@ -3462,7 +3480,7 @@
     ]
   },
   {
-    "id": "deal-flipp-193",
+    "id": "deal-flipp-194",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Steak N Shake 32-oz. frozen fries",
@@ -3480,7 +3498,7 @@
     ]
   },
   {
-    "id": "deal-flipp-194",
+    "id": "deal-flipp-195",
     "storeId": "pioneer-columbus",
     "storeName": "Pioneer Supermarket",
     "title": "Farm Raised, Previously Frozen, Striped Pangasius Swai Fillet",
@@ -3498,7 +3516,7 @@
     ]
   },
   {
-    "id": "deal-flipp-195",
+    "id": "deal-flipp-196",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Select Stouffer's frozen family meals",
@@ -3516,7 +3534,7 @@
     ]
   },
   {
-    "id": "deal-flipp-196",
+    "id": "deal-flipp-197",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Select Good & Gather frozen appetizers & snacks",
@@ -3535,7 +3553,7 @@
     ]
   },
   {
-    "id": "deal-flipp-197",
+    "id": "deal-flipp-198",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Breyer's Ice Cream or Frozen Dairy Dessert",
@@ -3553,7 +3571,23 @@
     ]
   },
   {
-    "id": "deal-flipp-198",
+    "id": "deal-flipp-199",
+    "storeId": "aldi-downtown",
+    "storeName": "ALDI",
+    "title": "CROFTON Snack 'n' Sip",
+    "description": "",
+    "price": 3.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "snacks",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-16T05:00:00+00:00",
+    "validTo": "2026-12-23T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-200",
     "storeId": "family-dollar-myrtle",
     "storeName": "Family Dollar",
     "title": "Cheez‑It Crackers, Snap'd, Snack Mix, or Club Minis",
@@ -3569,7 +3603,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-199",
+    "id": "deal-flipp-201",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Select Lay's, Miss Vickie's, Smartfood & Rold Gold snacks",
@@ -3587,55 +3621,7 @@
     ]
   },
   {
-    "id": "deal-flipp-200",
-    "storeId": "aldi-downtown",
-    "storeName": "ALDI",
-    "title": "KIRKTON HOUSE Movie Night Snack Tray",
-    "description": "",
-    "price": 9.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "snacks",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-16T05:00:00+00:00",
-    "validTo": "2026-12-23T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-201",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Clean Simple Eats 0.88-oz. white chocolate peppermint protein powder.†",
-    "description": "SALE",
-    "price": 3,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "other",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-06T05:00:00+00:00",
-    "validTo": "2026-12-13T04:59:59+00:00",
-    "tags": []
-  },
-  {
     "id": "deal-flipp-202",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Favorite Day™ 24-ct. candy canes",
-    "description": "Sale",
-    "price": 6,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "canned",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-06T05:00:00+00:00",
-    "validTo": "2026-12-13T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-203",
     "storeId": "family-dollar-myrtle",
     "storeName": "Family Dollar",
     "title": "Chester's, Baken-ets, Munchos, or Santitas Snacks",
@@ -3651,6 +3637,22 @@
     "tags": [
       "snacks"
     ]
+  },
+  {
+    "id": "deal-flipp-203",
+    "storeId": "aldi-downtown",
+    "storeName": "ALDI",
+    "title": "KIRKTON HOUSE Movie Night Snack Tray",
+    "description": "",
+    "price": 9.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "snacks",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-16T05:00:00+00:00",
+    "validTo": "2026-12-23T04:59:59+00:00",
+    "tags": []
   },
   {
     "id": "deal-flipp-204",
@@ -3670,22 +3672,38 @@
   },
   {
     "id": "deal-flipp-205",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "SNACK PACK PUDDING",
-    "description": "",
-    "price": 1.99,
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Clean Simple Eats 0.88-oz. white chocolate peppermint protein powder.†",
+    "description": "SALE",
+    "price": 3,
     "unit": "each",
     "originalPrice": null,
-    "category": "snacks",
+    "category": "other",
     "type": "weekly-flyer",
     "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
+    "validFrom": "2026-12-06T05:00:00+00:00",
+    "validTo": "2026-12-13T04:59:59+00:00",
     "tags": []
   },
   {
     "id": "deal-flipp-206",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Favorite Day™ 24-ct. candy canes",
+    "description": "Sale",
+    "price": 6,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "canned",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-06T05:00:00+00:00",
+    "validTo": "2026-12-13T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-207",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "SNACK PACK PUDDING",
@@ -3701,7 +3719,23 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-207",
+    "id": "deal-flipp-208",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "SNACK PACK PUDDING",
+    "description": "",
+    "price": 1.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "snacks",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-209",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Boots & Barkley™ 4-pk. candy cane & reindeer cat toy set",
@@ -3717,7 +3751,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-208",
+    "id": "deal-flipp-210",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Wondershop™ gifting 110-ft. candy cane stripe ribbon",
@@ -3733,23 +3767,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-209",
-    "storeId": "aldi-downtown",
-    "storeName": "ALDI",
-    "title": "CROFTON Snack 'n' Sip",
-    "description": "",
-    "price": 3.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "snacks",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-16T05:00:00+00:00",
-    "validTo": "2026-12-23T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-210",
+    "id": "deal-flipp-211",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Welch's Fruit Snacks",
@@ -3768,7 +3786,7 @@
     ]
   },
   {
-    "id": "deal-flipp-211",
+    "id": "deal-flipp-212",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "KERRYGOLD CHEESE SNACKS",
@@ -3787,7 +3805,7 @@
     ]
   },
   {
-    "id": "deal-flipp-212",
+    "id": "deal-flipp-213",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Snack Factory Pretzel Crisps",
@@ -3803,7 +3821,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-213",
+    "id": "deal-flipp-214",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Stop & Shop Sandwich or Snack Bags",
@@ -3819,7 +3837,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-214",
+    "id": "deal-flipp-215",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Sale Select Little Debbie snack cakes‡",
@@ -3835,7 +3853,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-215",
+    "id": "deal-flipp-216",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Borden Singles, Snack Sticks, Slices or Dips",
@@ -3851,7 +3869,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-216",
+    "id": "deal-flipp-217",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Frito Lay Party Size Snacks",
@@ -3869,7 +3887,7 @@
     ]
   },
   {
-    "id": "deal-flipp-217",
+    "id": "deal-flipp-218",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Nutter Butter family-size snacks",
@@ -3888,7 +3906,7 @@
     ]
   },
   {
-    "id": "deal-flipp-218",
+    "id": "deal-flipp-219",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Select Little Spoon Fruit Puzzlers fruit snacks",
@@ -3907,7 +3925,7 @@
     ]
   },
   {
-    "id": "deal-flipp-219",
+    "id": "deal-flipp-220",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Airwick Essential Oil Refill",
@@ -3925,7 +3943,7 @@
     ]
   },
   {
-    "id": "deal-flipp-220",
+    "id": "deal-flipp-221",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "MAZOLA OIL",
@@ -3943,7 +3961,7 @@
     ]
   },
   {
-    "id": "deal-flipp-221",
+    "id": "deal-flipp-222",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Stop & Shop Olive Oil",
@@ -3961,30 +3979,12 @@
     ]
   },
   {
-    "id": "deal-flipp-222",
+    "id": "deal-flipp-223",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Orville Redenbacher's Microwave Popcorn or Oil",
     "description": "",
     "price": 3.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "oil"
-    ]
-  },
-  {
-    "id": "deal-flipp-223",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "BERTOLLI OLIVE OIL",
-    "description": "",
-    "price": 7.99,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -4016,6 +4016,24 @@
   },
   {
     "id": "deal-flipp-225",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "BERTOLLI OLIVE OIL",
+    "description": "",
+    "price": 7.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "oil"
+    ]
+  },
+  {
+    "id": "deal-flipp-226",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "Krasdale CORN OIL",
@@ -4033,30 +4051,12 @@
     ]
   },
   {
-    "id": "deal-flipp-226",
+    "id": "deal-flipp-227",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "MAZOLA CORN OIL",
     "description": "",
     "price": 11.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "oil"
-    ]
-  },
-  {
-    "id": "deal-flipp-227",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "KRASDALE PURE CORN OIL",
-    "description": "",
-    "price": 29.99,
     "unit": "each",
     "originalPrice": null,
     "category": "pantry",
@@ -4088,6 +4088,24 @@
   },
   {
     "id": "deal-flipp-229",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "KRASDALE PURE CORN OIL",
+    "description": "",
+    "price": 29.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "pantry",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "oil"
+    ]
+  },
+  {
+    "id": "deal-flipp-230",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Rao's Pasta Sauce or Pompeian Olive Oil",
@@ -4102,24 +4120,6 @@
     "validTo": "2026-12-18T04:59:59+00:00",
     "tags": [
       "pasta",
-      "oil"
-    ]
-  },
-  {
-    "id": "deal-flipp-230",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "GOYA EXTRA VIRGIN OLIVE OIL",
-    "description": "",
-    "price": 10.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "pantry",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
       "oil"
     ]
   },
@@ -4143,29 +4143,29 @@
   },
   {
     "id": "deal-flipp-232",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "B&M Baked Beans",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "GOYA EXTRA VIRGIN OLIVE OIL",
     "description": "",
-    "price": 2.99,
+    "price": 10.99,
     "unit": "each",
     "originalPrice": null,
-    "category": "canned",
+    "category": "pantry",
     "type": "weekly-flyer",
     "source": "flipp",
     "validFrom": "2026-12-11T05:00:00+00:00",
     "validTo": "2026-12-18T04:59:59+00:00",
     "tags": [
-      "beans"
+      "oil"
     ]
   },
   {
     "id": "deal-flipp-233",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "GOYA BEANS",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "B&M Baked Beans",
     "description": "",
-    "price": 5,
+    "price": 2.99,
     "unit": "each",
     "originalPrice": null,
     "category": "canned",
@@ -4197,6 +4197,24 @@
   },
   {
     "id": "deal-flipp-235",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "GOYA BEANS",
+    "description": "",
+    "price": 5,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "canned",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "beans"
+    ]
+  },
+  {
+    "id": "deal-flipp-236",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Président Pub Cheese, BelGioioso Cheese Wedge or Shaved Italian Cheese",
@@ -4214,7 +4232,7 @@
     ]
   },
   {
-    "id": "deal-flipp-236",
+    "id": "deal-flipp-237",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "KRASDALE CHEDDAR CHEESE",
@@ -4232,7 +4250,7 @@
     ]
   },
   {
-    "id": "deal-flipp-237",
+    "id": "deal-flipp-238",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "POLLY-O SHREDDED MOZZARELLA CHEESE",
@@ -4250,7 +4268,7 @@
     ]
   },
   {
-    "id": "deal-flipp-238",
+    "id": "deal-flipp-239",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Sartori Cheddar Cheese",
@@ -4268,7 +4286,25 @@
     ]
   },
   {
-    "id": "deal-flipp-239",
+    "id": "deal-flipp-240",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "BORDEN AMERICAN CHEESE SINGLES",
+    "description": "",
+    "price": 7,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-241",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Jarlsberg Cheese",
@@ -4286,7 +4322,7 @@
     ]
   },
   {
-    "id": "deal-flipp-240",
+    "id": "deal-flipp-242",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "ALPINE LACE SWISS CHEESE",
@@ -4304,7 +4340,7 @@
     ]
   },
   {
-    "id": "deal-flipp-241",
+    "id": "deal-flipp-243",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "4C Grated Cheese",
@@ -4322,7 +4358,7 @@
     ]
   },
   {
-    "id": "deal-flipp-242",
+    "id": "deal-flipp-244",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "KERRYGOLD SHARP CHEDDAR BAR",
@@ -4338,7 +4374,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-243",
+    "id": "deal-flipp-245",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Good & Gather 8-oz. shredded cheese.",
@@ -4356,25 +4392,7 @@
     ]
   },
   {
-    "id": "deal-flipp-244",
-    "storeId": "pioneer-columbus",
-    "storeName": "Pioneer Supermarket",
-    "title": "BelGioioso Fresh Mozzarella Cheese",
-    "description": "",
-    "price": 2.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-07T05:00:00+00:00",
-    "validTo": "2026-12-14T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-flipp-245",
+    "id": "deal-flipp-246",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Stop & Shop Cubed Cheese",
@@ -4392,25 +4410,25 @@
     ]
   },
   {
-    "id": "deal-flipp-246",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Sargento Shredded or Stop & Shop Chunk Cheese",
+    "id": "deal-flipp-247",
+    "storeId": "pioneer-columbus",
+    "storeName": "Pioneer Supermarket",
+    "title": "BelGioioso Fresh Mozzarella Cheese",
     "description": "",
-    "price": 1.88,
+    "price": 2.99,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
     "type": "weekly-flyer",
     "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
+    "validFrom": "2026-12-07T05:00:00+00:00",
+    "validTo": "2026-12-14T04:59:59+00:00",
     "tags": [
       "cheese"
     ]
   },
   {
-    "id": "deal-flipp-247",
+    "id": "deal-flipp-248",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "BORDEN SHREDDED CHEESES",
@@ -4428,7 +4446,25 @@
     ]
   },
   {
-    "id": "deal-flipp-248",
+    "id": "deal-flipp-249",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Sargento Shredded or Stop & Shop Chunk Cheese",
+    "description": "",
+    "price": 1.88,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-250",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "POLLY-O STRING CHEESE",
@@ -4446,7 +4482,7 @@
     ]
   },
   {
-    "id": "deal-flipp-249",
+    "id": "deal-flipp-251",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "PRESIDENT CRUMBLED FETA CHEESE",
@@ -4464,25 +4500,7 @@
     ]
   },
   {
-    "id": "deal-flipp-250",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "KRASDALE SLICED CHEESE",
-    "description": "",
-    "price": 5,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-flipp-251",
+    "id": "deal-flipp-252",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "SINCERELY, BRIGITTE CHEESE",
@@ -4500,31 +4518,13 @@
     ]
   },
   {
-    "id": "deal-flipp-252",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "KRAFT VELVEETA CHEESE",
-    "description": "",
-    "price": 10.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
     "id": "deal-flipp-253",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Parmigiano Reggiano Cheese",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "KRASDALE SLICED CHEESE",
     "description": "",
-    "price": 19.99,
-    "unit": "per lb",
+    "price": 5,
+    "unit": "each",
     "originalPrice": null,
     "category": "dairy",
     "type": "weekly-flyer",
@@ -4555,6 +4555,42 @@
   },
   {
     "id": "deal-flipp-255",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "KRAFT VELVEETA CHEESE",
+    "description": "",
+    "price": 10.49,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-256",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Parmigiano Reggiano Cheese",
+    "description": "",
+    "price": 19.99,
+    "unit": "per lb",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-257",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "CABOT ASSORTED CHEESES",
@@ -4572,61 +4608,7 @@
     ]
   },
   {
-    "id": "deal-flipp-256",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "YANCEY'S FANCY CHEESE",
-    "description": "",
-    "price": 5.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-flipp-257",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "GALBANI MOZZARELLA CHEESE",
-    "description": "",
-    "price": 7,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
     "id": "deal-flipp-258",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "BELGIOIOSO CHEESE CUPS",
-    "description": "",
-    "price": 6.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-flipp-259",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Boursin Gourmet Cheese",
@@ -4644,7 +4626,61 @@
     ]
   },
   {
+    "id": "deal-flipp-259",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "YANCEY'S FANCY CHEESE",
+    "description": "",
+    "price": 5.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
     "id": "deal-flipp-260",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "BELGIOIOSO CHEESE CUPS",
+    "description": "",
+    "price": 6.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-261",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "GALBANI MOZZARELLA CHEESE",
+    "description": "",
+    "price": 7,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-262",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "BELGIOIOSO NATURAL PARMESAN CHEESE",
@@ -4662,7 +4698,7 @@
     ]
   },
   {
-    "id": "deal-flipp-261",
+    "id": "deal-flipp-263",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "BELGIOIOSO GRATED COTIJA CHEESE",
@@ -4680,48 +4716,12 @@
     ]
   },
   {
-    "id": "deal-flipp-262",
+    "id": "deal-flipp-264",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Jarlsberg Cheese, Cubed or Sliced",
     "description": "",
     "price": 8.99,
-    "unit": "per lb",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-flipp-263",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "BORDEN AMERICAN CHEESE SINGLES",
-    "description": "",
-    "price": 7,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "cheese"
-    ]
-  },
-  {
-    "id": "deal-flipp-264",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "LAND O LAKES AMERICAN CHEESE",
-    "description": "",
-    "price": 5.99,
     "unit": "per lb",
     "originalPrice": null,
     "category": "dairy",
@@ -4753,11 +4753,11 @@
   },
   {
     "id": "deal-flipp-266",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "BelGioioso Mild Provolone or Low-Moisture Mozzarella Cheese",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "LAND O LAKES AMERICAN CHEESE",
     "description": "",
-    "price": 6.49,
+    "price": 5.99,
     "unit": "per lb",
     "originalPrice": null,
     "category": "dairy",
@@ -4789,6 +4789,24 @@
   },
   {
     "id": "deal-flipp-268",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "BelGioioso Mild Provolone or Low-Moisture Mozzarella Cheese",
+    "description": "",
+    "price": 6.49,
+    "unit": "per lb",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-269",
     "storeId": "aldi-downtown",
     "storeName": "ALDI",
     "title": "FRIENDLY FARMS Ricotta Cheese",
@@ -4806,7 +4824,7 @@
     ]
   },
   {
-    "id": "deal-flipp-269",
+    "id": "deal-flipp-270",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "VIOLIFE LIKE CHEESE",
@@ -4824,7 +4842,7 @@
     ]
   },
   {
-    "id": "deal-flipp-270",
+    "id": "deal-flipp-271",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Alouette Cheese Spread",
@@ -4842,7 +4860,7 @@
     ]
   },
   {
-    "id": "deal-flipp-271",
+    "id": "deal-flipp-272",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "ALOUETTE CHEESE SPREAD",
@@ -4860,7 +4878,7 @@
     ]
   },
   {
-    "id": "deal-flipp-272",
+    "id": "deal-flipp-273",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Vermont Creamery Goat Cheese",
@@ -4878,7 +4896,7 @@
     ]
   },
   {
-    "id": "deal-flipp-273",
+    "id": "deal-flipp-274",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "FRIGO CHEESEHEADS CHEESE STICKS",
@@ -4896,7 +4914,7 @@
     ]
   },
   {
-    "id": "deal-flipp-274",
+    "id": "deal-flipp-275",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Good & Gather™ 8-oz. cream cheese.",
@@ -4914,7 +4932,7 @@
     ]
   },
   {
-    "id": "deal-flipp-275",
+    "id": "deal-flipp-276",
     "storeId": "aldi-downtown",
     "storeName": "ALDI",
     "title": "HAPPY FARMS Cream Cheese",
@@ -4932,7 +4950,7 @@
     ]
   },
   {
-    "id": "deal-flipp-276",
+    "id": "deal-flipp-277",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Stop & Shop Cream Cheese",
@@ -4950,7 +4968,7 @@
     ]
   },
   {
-    "id": "deal-flipp-277",
+    "id": "deal-flipp-278",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "PHILADELPHIA CREAM CHEESE",
@@ -4968,7 +4986,7 @@
     ]
   },
   {
-    "id": "deal-flipp-278",
+    "id": "deal-flipp-279",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "PHILADELPHIA CREAM CHEESE",
@@ -4986,7 +5004,25 @@
     ]
   },
   {
-    "id": "deal-flipp-279",
+    "id": "deal-flipp-280",
+    "storeId": "family-dollar-myrtle",
+    "storeName": "Family Dollar",
+    "title": "Philadelphia Cream Cheese",
+    "description": "",
+    "price": 6,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-13T05:00:00+00:00",
+    "validTo": "2026-12-20T04:59:59+00:00",
+    "tags": [
+      "cheese"
+    ]
+  },
+  {
+    "id": "deal-flipp-281",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Philadelphia Cream Cheese",
@@ -5004,7 +5040,7 @@
     ]
   },
   {
-    "id": "deal-flipp-280",
+    "id": "deal-flipp-282",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Stop & Shop Cream Cheese Spread",
@@ -5022,7 +5058,7 @@
     ]
   },
   {
-    "id": "deal-flipp-281",
+    "id": "deal-flipp-283",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "LA YOGURT PROBIOTIC YOGURT",
@@ -5038,7 +5074,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-282",
+    "id": "deal-flipp-284",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "LA YOGURT YOGURT",
@@ -5054,7 +5090,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-283",
+    "id": "deal-flipp-285",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Select Yoplait 6-oz. single-serve yogurt",
@@ -5070,7 +5106,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-284",
+    "id": "deal-flipp-286",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Select Chobani 4-pk. Greek yogurt",
@@ -5086,60 +5122,28 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-285",
-    "storeId": "aldi-downtown",
-    "storeName": "ALDI",
-    "title": "Friendly Farms Nonfat Yogurt",
-    "description": "",
-    "price": 2.69,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-09T05:00:00+00:00",
-    "validTo": "2026-12-16T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-286",
-    "storeId": "aldi-downtown",
-    "storeName": "ALDI",
-    "title": "Friendly Farms Plain Nonfat Greek Yogurt",
-    "description": "",
-    "price": 2.79,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-09T05:00:00+00:00",
-    "validTo": "2026-12-16T04:59:59+00:00",
-    "tags": []
-  },
-  {
     "id": "deal-flipp-287",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Oikos Yogurt",
+    "storeId": "pioneer-columbus",
+    "storeName": "Pioneer Supermarket",
+    "title": "Chobani Greek Yogurt",
     "description": "",
-    "price": 5.99,
+    "price": 5,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
     "type": "weekly-flyer",
     "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
+    "validFrom": "2026-12-07T05:00:00+00:00",
+    "validTo": "2026-12-14T04:59:59+00:00",
     "tags": []
   },
   {
     "id": "deal-flipp-288",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
-    "title": "Stonyfield Yogurt",
+    "title": "Oikos Yogurt",
     "description": "",
-    "price": 4.99,
+    "price": 5.99,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
@@ -5167,6 +5171,38 @@
   },
   {
     "id": "deal-flipp-290",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Stonyfield Yogurt",
+    "description": "",
+    "price": 4.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-291",
+    "storeId": "aldi-downtown",
+    "storeName": "ALDI",
+    "title": "Friendly Farms Nonfat Yogurt",
+    "description": "",
+    "price": 2.69,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-09T05:00:00+00:00",
+    "validTo": "2026-12-16T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-292",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "NOOSA YOGHURT",
@@ -5182,7 +5218,23 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-291",
+    "id": "deal-flipp-293",
+    "storeId": "aldi-downtown",
+    "storeName": "ALDI",
+    "title": "Friendly Farms Plain Nonfat Greek Yogurt",
+    "description": "",
+    "price": 2.79,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-09T05:00:00+00:00",
+    "validTo": "2026-12-16T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-294",
     "storeId": "pioneer-columbus",
     "storeName": "Pioneer Supermarket",
     "title": "Yoplait Oui French Style Yogurt",
@@ -5198,39 +5250,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-292",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "SIGGI'S PLANT BASED YOGURT",
-    "description": "",
-    "price": 4,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-293",
-    "storeId": "aldi-downtown",
-    "storeName": "ALDI",
-    "title": "SPECIALLY SELECTED Indulgent Greek Yogurt",
-    "description": "",
-    "price": 3.59,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-09T05:00:00+00:00",
-    "validTo": "2026-12-16T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-294",
+    "id": "deal-flipp-295",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "CHOBANI GREEK YOGURT",
@@ -5246,7 +5266,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-295",
+    "id": "deal-flipp-296",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "THE GREEK GODS YOGURT",
@@ -5259,22 +5279,6 @@
     "source": "flipp",
     "validFrom": "2026-12-11T05:00:00+00:00",
     "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-296",
-    "storeId": "pioneer-columbus",
-    "storeName": "Pioneer Supermarket",
-    "title": "Chobani Greek Yogurt",
-    "description": "",
-    "price": 5,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-07T05:00:00+00:00",
-    "validTo": "2026-12-14T04:59:59+00:00",
     "tags": []
   },
   {
@@ -5295,6 +5299,38 @@
   },
   {
     "id": "deal-flipp-298",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "SIGGI'S PLANT BASED YOGURT",
+    "description": "",
+    "price": 4,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-299",
+    "storeId": "aldi-downtown",
+    "storeName": "ALDI",
+    "title": "SPECIALLY SELECTED Indulgent Greek Yogurt",
+    "description": "",
+    "price": 3.59,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-09T05:00:00+00:00",
+    "validTo": "2026-12-16T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-300",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Dannon Greek, Too Good, Yo Crunch or Yoplait Protein Yogurt",
@@ -5310,25 +5346,25 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-299",
-    "storeId": "target-atlantic",
-    "storeName": "Target",
-    "title": "Good & Gather 1-lb. salted butter",
+    "id": "deal-flipp-301",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "KERRY GOLD BUTTER",
     "description": "",
-    "price": 3.19,
+    "price": 4.99,
     "unit": "each",
     "originalPrice": null,
     "category": "dairy",
     "type": "weekly-flyer",
     "source": "flipp",
-    "validFrom": "2026-12-06T05:00:00+00:00",
-    "validTo": "2026-12-13T04:59:59+00:00",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
     "tags": [
       "butter"
     ]
   },
   {
-    "id": "deal-flipp-300",
+    "id": "deal-flipp-302",
     "storeId": "aldi-downtown",
     "storeName": "ALDI",
     "title": "COUNTRYSIDE CREAMERY Butter Quarters",
@@ -5346,7 +5382,25 @@
     ]
   },
   {
-    "id": "deal-flipp-301",
+    "id": "deal-flipp-303",
+    "storeId": "target-atlantic",
+    "storeName": "Target",
+    "title": "Good & Gather 1-lb. salted butter",
+    "description": "",
+    "price": 3.19,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-06T05:00:00+00:00",
+    "validTo": "2026-12-13T04:59:59+00:00",
+    "tags": [
+      "butter"
+    ]
+  },
+  {
+    "id": "deal-flipp-304",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Kerrygold Butter",
@@ -5364,7 +5418,7 @@
     ]
   },
   {
-    "id": "deal-flipp-302",
+    "id": "deal-flipp-305",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "TRULY BUTTER",
@@ -5382,7 +5436,7 @@
     ]
   },
   {
-    "id": "deal-flipp-303",
+    "id": "deal-flipp-306",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "LAND O LAKES SPREADABLE BUTTER",
@@ -5400,7 +5454,7 @@
     ]
   },
   {
-    "id": "deal-flipp-304",
+    "id": "deal-flipp-307",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "BREAKSTONE'S WHIPPED BUTTER",
@@ -5418,7 +5472,7 @@
     ]
   },
   {
-    "id": "deal-flipp-305",
+    "id": "deal-flipp-308",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "ORGANIC VALLEY BUTTER",
@@ -5437,25 +5491,7 @@
     ]
   },
   {
-    "id": "deal-flipp-306",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "KERRY GOLD BUTTER",
-    "description": "",
-    "price": 4.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "butter"
-    ]
-  },
-  {
-    "id": "deal-flipp-307",
+    "id": "deal-flipp-309",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "LAND O LAKES WHIPPED BUTTER",
@@ -5473,7 +5509,7 @@
     ]
   },
   {
-    "id": "deal-flipp-308",
+    "id": "deal-flipp-310",
     "storeId": "pioneer-columbus",
     "storeName": "Pioneer Supermarket",
     "title": "Unsalted or Salted Hotel Bar Whipped Butter",
@@ -5491,7 +5527,7 @@
     ]
   },
   {
-    "id": "deal-flipp-309",
+    "id": "deal-flipp-311",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "Quarters: Salted or Unsalted •HOTEL BAR •KELLER'S BUTTER",
@@ -5509,7 +5545,7 @@
     ]
   },
   {
-    "id": "deal-flipp-310",
+    "id": "deal-flipp-312",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "PRESIDENT BUTTER",
@@ -5527,7 +5563,7 @@
     ]
   },
   {
-    "id": "deal-flipp-311",
+    "id": "deal-flipp-313",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "LAND O LAKES BUTTER",
@@ -5545,7 +5581,7 @@
     ]
   },
   {
-    "id": "deal-flipp-312",
+    "id": "deal-flipp-314",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Florida's Natural Orange Juice",
@@ -5561,7 +5597,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-313",
+    "id": "deal-flipp-315",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "APPLE & EVE APPLE JUICE",
@@ -5579,7 +5615,7 @@
     ]
   },
   {
-    "id": "deal-flipp-314",
+    "id": "deal-flipp-316",
     "storeId": "family-dollar-myrtle",
     "storeName": "Family Dollar",
     "title": "Ocean Spray Cranberry Juices",
@@ -5595,7 +5631,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-315",
+    "id": "deal-flipp-317",
     "storeId": "family-dollar-myrtle",
     "storeName": "Family Dollar",
     "title": "Simply Orange Juice",
@@ -5611,7 +5647,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-316",
+    "id": "deal-flipp-318",
     "storeId": "pioneer-columbus",
     "storeName": "Pioneer Supermarket",
     "title": "Orange Peach Mango Juice, Ruby Red Grapefruit Juice or Florida's Natural Premium Orange Juice",
@@ -5629,7 +5665,7 @@
     ]
   },
   {
-    "id": "deal-flipp-317",
+    "id": "deal-flipp-319",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "WELCH'S JUICE",
@@ -5645,7 +5681,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-318",
+    "id": "deal-flipp-320",
     "storeId": "aldi-downtown",
     "storeName": "ALDI",
     "title": "NATURE'S NECTAR Mango 100% Juice",
@@ -5661,7 +5697,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-319",
+    "id": "deal-flipp-321",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "SIMPLY ORANGE JUICE",
@@ -5677,7 +5713,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-320",
+    "id": "deal-flipp-322",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Good & Gather 52-oz. orange juice.",
@@ -5693,7 +5729,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-321",
+    "id": "deal-flipp-323",
     "storeId": "aldi-downtown",
     "storeName": "ALDI",
     "title": "NATURE'S NECTAR Never from Concentrate Orange Juice No Pulp",
@@ -5709,25 +5745,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-322",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "APPLE & EVE CRANBERRY JUICE",
-    "description": "",
-    "price": 4.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "produce",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "apple"
-    ]
-  },
-  {
-    "id": "deal-flipp-323",
+    "id": "deal-flipp-324",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "APPLE & EVE CRANBERRY JUICE",
@@ -5745,7 +5763,25 @@
     ]
   },
   {
-    "id": "deal-flipp-324",
+    "id": "deal-flipp-325",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "APPLE & EVE CRANBERRY JUICE",
+    "description": "",
+    "price": 4.49,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "produce",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "apple"
+    ]
+  },
+  {
+    "id": "deal-flipp-326",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "WELCH'S SPARKLING JUICE",
@@ -5761,7 +5797,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-325",
+    "id": "deal-flipp-327",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "DOLE 100% JUICE",
@@ -5777,7 +5813,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-326",
+    "id": "deal-flipp-328",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "TROPICANA PURE PREMIUM ORANGE JUICE",
@@ -5793,43 +5829,9 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-327",
+    "id": "deal-flipp-329",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
-    "title": "LIBBY'S PINEAPPLE JUICE",
-    "description": "",
-    "price": 5.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "produce",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "apple"
-    ]
-  },
-  {
-    "id": "deal-flipp-328",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "KRASDALE ORANGE JUICE",
-    "description": "",
-    "price": 6.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "beverages",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-329",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
     "title": "LIBBY'S PINEAPPLE JUICE",
     "description": "",
     "price": 5.99,
@@ -5848,6 +5850,40 @@
     "id": "deal-flipp-330",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
+    "title": "KRASDALE ORANGE JUICE",
+    "description": "",
+    "price": 6.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "beverages",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-331",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "LIBBY'S PINEAPPLE JUICE",
+    "description": "",
+    "price": 5.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "produce",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "apple"
+    ]
+  },
+  {
+    "id": "deal-flipp-332",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
     "title": "APPLE & EVE APPLE JUICE",
     "description": "",
     "price": 5,
@@ -5863,7 +5899,7 @@
     ]
   },
   {
-    "id": "deal-flipp-331",
+    "id": "deal-flipp-333",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "TROPICANA PURE PREMIUM ORANGE JUICE",
@@ -5879,7 +5915,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-332",
+    "id": "deal-flipp-334",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "TREE RIPE PREMIUM ORANGE JUICE",
@@ -5895,7 +5931,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-333",
+    "id": "deal-flipp-335",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Eight O'Clock Coffee",
@@ -5911,7 +5947,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-334",
+    "id": "deal-flipp-336",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "LA COLOMBE COLD BREW COFFEE",
@@ -5927,7 +5963,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-335",
+    "id": "deal-flipp-337",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "MAXWELL HOUSE COFFEE",
@@ -5943,23 +5979,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-336",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "STARBUCKS COFFEE",
-    "description": "",
-    "price": 8.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "beverages",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-337",
+    "id": "deal-flipp-338",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Good & Gather 48-oz. cold brew coffee.",
@@ -5975,7 +5995,39 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-338",
+    "id": "deal-flipp-339",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "STARBUCKS COFFEE",
+    "description": "",
+    "price": 8.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "beverages",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-340",
+    "storeId": "family-dollar-myrtle",
+    "storeName": "Family Dollar",
+    "title": "Folgers Coffee",
+    "description": "",
+    "price": 9.95,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "beverages",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-13T05:00:00+00:00",
+    "validTo": "2026-12-20T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-341",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Café Pilon Coffee",
@@ -5991,7 +6043,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-339",
+    "id": "deal-flipp-342",
     "storeId": "pioneer-columbus",
     "storeName": "Pioneer Supermarket",
     "title": "Chock Full o' Nuts Coffee",
@@ -6007,7 +6059,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-340",
+    "id": "deal-flipp-343",
     "storeId": "pioneer-columbus",
     "storeName": "Pioneer Supermarket",
     "title": "Café Bustelo Coffee",
@@ -6023,7 +6075,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-341",
+    "id": "deal-flipp-344",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "STARBUCKS GROUND COFFEE",
@@ -6039,7 +6091,23 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-342",
+    "id": "deal-flipp-345",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "STUMPTOWN WHOLE BEAN COFFEE",
+    "description": "",
+    "price": 13.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "canned",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-346",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "STUMPTOWN WHOLE BEAN COFFEE",
@@ -6055,7 +6123,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-343",
+    "id": "deal-flipp-347",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Chock Full O'Nuts Coffee",
@@ -6071,23 +6139,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-344",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "STUMPTOWN WHOLE BEAN COFFEE",
-    "description": "",
-    "price": 13.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "canned",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-345",
+    "id": "deal-flipp-348",
     "storeId": "pioneer-columbus",
     "storeName": "Pioneer Supermarket",
     "title": "Nescafé Clásico Instant Coffee",
@@ -6103,7 +6155,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-346",
+    "id": "deal-flipp-349",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "NESCAFÉ CLASICO INSTANT COFFEE",
@@ -6119,7 +6171,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-347",
+    "id": "deal-flipp-350",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "NESCAFÉ TASTER'S CHOICE INSTANT COFFEE",
@@ -6135,7 +6187,23 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-348",
+    "id": "deal-flipp-351",
+    "storeId": "family-dollar-myrtle",
+    "storeName": "Family Dollar",
+    "title": "Nescafé Taster's Choice Instant Coffee",
+    "description": "",
+    "price": 11,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "beverages",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-13T05:00:00+00:00",
+    "validTo": "2026-12-20T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-352",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "NESCAFÉ TASTER'S CHOICE INSTANT DECAF COFFEE",
@@ -6151,7 +6219,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-349",
+    "id": "deal-flipp-353",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "NESCAFÉ CLASICO INSTANT COFFEE",
@@ -6167,7 +6235,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-350",
+    "id": "deal-flipp-354",
     "storeId": "family-dollar-myrtle",
     "storeName": "Family Dollar",
     "title": "Folgers Classic Roast Coffee 25.9 oz. or Café Bustelo Espresso Ground Coffee 22 oz.",
@@ -6183,7 +6251,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-351",
+    "id": "deal-flipp-355",
     "storeId": "aldi-downtown",
     "storeName": "ALDI",
     "title": "BARISSIMO Blonde or Dark Roast Iced Coffee",
@@ -6199,7 +6267,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-352",
+    "id": "deal-flipp-356",
     "storeId": "target-atlantic",
     "storeName": "Target",
     "title": "Dunkin' 22-ct. single-serve coffee pods",
@@ -6215,23 +6283,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-353",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "PANERA SOUP",
-    "description": "",
-    "price": 4.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "canned",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-354",
+    "id": "deal-flipp-357",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Panera Soup",
@@ -6247,75 +6299,107 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-355",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "CAMPBELL'S CREAM OF MUSHROOM SOUP",
-    "description": "",
-    "price": 2.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-356",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "CAMPBELL'S CREAM OF MUSHROOM SOUP",
-    "description": "",
-    "price": 2.49,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "dairy",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-357",
-    "storeId": "ctownsupermarket-dekalb",
-    "storeName": "C-Town Supermarkets",
-    "title": "CAMPBELL'S CHICKEN NOODLE SOUP",
-    "description": "",
-    "price": 3,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "meat",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "chicken"
-    ]
-  },
-  {
     "id": "deal-flipp-358",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "CAMPBELL'S CHICKEN NOODLE SOUP",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "PANERA SOUP",
     "description": "",
-    "price": 3,
+    "price": 4.99,
     "unit": "each",
     "originalPrice": null,
-    "category": "meat",
+    "category": "canned",
     "type": "weekly-flyer",
     "source": "flipp",
     "validFrom": "2026-12-11T05:00:00+00:00",
     "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": [
-      "chicken"
-    ]
+    "tags": []
   },
   {
     "id": "deal-flipp-359",
+    "storeId": "family-dollar-myrtle",
+    "storeName": "Family Dollar",
+    "title": "Purina Friskies Lil' Soups 1.2 oz.",
+    "description": "",
+    "price": 1.5,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "canned",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-13T05:00:00+00:00",
+    "validTo": "2026-12-20T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-360",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "CAMPBELL'S CREAM OF MUSHROOM SOUP",
+    "description": "",
+    "price": 2.49,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-361",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "CAMPBELL'S CREAM OF MUSHROOM SOUP",
+    "description": "",
+    "price": 2.49,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "dairy",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-362",
+    "storeId": "ctownsupermarket-dekalb",
+    "storeName": "C-Town Supermarkets",
+    "title": "CAMPBELL'S CHICKEN NOODLE SOUP",
+    "description": "",
+    "price": 3,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "chicken"
+    ]
+  },
+  {
+    "id": "deal-flipp-363",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "CAMPBELL'S CHICKEN NOODLE SOUP",
+    "description": "",
+    "price": 3,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "meat",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": [
+      "chicken"
+    ]
+  },
+  {
+    "id": "deal-flipp-364",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Pacific Creamy Soup",
@@ -6331,7 +6415,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-360",
+    "id": "deal-flipp-365",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Campbell's Tomato or Chicken Noodle Soup or Gravy",
@@ -6350,7 +6434,7 @@
     ]
   },
   {
-    "id": "deal-flipp-361",
+    "id": "deal-flipp-366",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Pacific Soup",
@@ -6366,7 +6450,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-362",
+    "id": "deal-flipp-367",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Pacific Condensed Soup",
@@ -6382,7 +6466,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-363",
+    "id": "deal-flipp-368",
     "storeId": "pioneer-columbus",
     "storeName": "Pioneer Supermarket",
     "title": "Scrod Fillet",
@@ -6398,7 +6482,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-364",
+    "id": "deal-flipp-369",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "GORTON'S BREADED FISH FILLETS",
@@ -6416,7 +6500,7 @@
     ]
   },
   {
-    "id": "deal-flipp-365",
+    "id": "deal-flipp-370",
     "storeId": "pioneer-columbus",
     "storeName": "Pioneer Supermarket",
     "title": "StarKist Solid White Tuna",
@@ -6432,7 +6516,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-366",
+    "id": "deal-flipp-371",
     "storeId": "bravo-livingston",
     "storeName": "Bravo Supermarket",
     "title": "BUMBLE BEE TUNA",
@@ -6448,7 +6532,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-367",
+    "id": "deal-flipp-372",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "BUMBLE BEE TUNA",
@@ -6464,23 +6548,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-368",
-    "storeId": "stop-and-shop-atlantic",
-    "storeName": "Stop & Shop",
-    "title": "Stop & Shop Shrimp Ring",
-    "description": "SALE",
-    "price": 15.99,
-    "unit": "each",
-    "originalPrice": null,
-    "category": "other",
-    "type": "weekly-flyer",
-    "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
-    "tags": []
-  },
-  {
-    "id": "deal-flipp-369",
+    "id": "deal-flipp-373",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Nature's Promise Shrimp Ring",
@@ -6496,7 +6564,23 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-370",
+    "id": "deal-flipp-374",
+    "storeId": "stop-and-shop-atlantic",
+    "storeName": "Stop & Shop",
+    "title": "Stop & Shop Shrimp Ring",
+    "description": "SALE",
+    "price": 15.99,
+    "unit": "each",
+    "originalPrice": null,
+    "category": "other",
+    "type": "weekly-flyer",
+    "source": "flipp",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
+    "tags": []
+  },
+  {
+    "id": "deal-flipp-375",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "GORTON'S SHRIMP",
@@ -6512,7 +6596,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-371",
+    "id": "deal-flipp-376",
     "storeId": "aldi-downtown",
     "storeName": "ALDI",
     "title": "FREMONT FISH MARKET Toss 'n' Serve Shrimp",
@@ -6528,7 +6612,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-372",
+    "id": "deal-flipp-377",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Ocean Innovations Shrimp",
@@ -6544,7 +6628,7 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-373",
+    "id": "deal-flipp-378",
     "storeId": "stop-and-shop-atlantic",
     "storeName": "Stop & Shop",
     "title": "Nature's Promise Shrimp",
@@ -6560,10 +6644,10 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-374",
-    "storeId": "bravo-livingston",
-    "storeName": "Bravo Supermarket",
-    "title": "LUNA ARTICA EXTRA LARGE COOKED SHRIMP",
+    "id": "deal-flipp-379",
+    "storeId": "pioneer-columbus",
+    "storeName": "Pioneer Supermarket",
+    "title": "Jade Lion Large Cooked Shrimp",
     "description": "",
     "price": 9.99,
     "unit": "each",
@@ -6571,12 +6655,12 @@
     "category": "other",
     "type": "weekly-flyer",
     "source": "flipp",
-    "validFrom": "2026-12-11T05:00:00+00:00",
-    "validTo": "2026-12-18T04:59:59+00:00",
+    "validFrom": "2026-12-07T05:00:00+00:00",
+    "validTo": "2026-12-14T04:59:59+00:00",
     "tags": []
   },
   {
-    "id": "deal-flipp-375",
+    "id": "deal-flipp-380",
     "storeId": "ctownsupermarket-dekalb",
     "storeName": "C-Town Supermarkets",
     "title": "LUNA ARTICA EXTRA LARGE COOKED SHRIMP",
@@ -6592,10 +6676,10 @@
     "tags": []
   },
   {
-    "id": "deal-flipp-376",
-    "storeId": "pioneer-columbus",
-    "storeName": "Pioneer Supermarket",
-    "title": "Jade Lion Large Cooked Shrimp",
+    "id": "deal-flipp-381",
+    "storeId": "bravo-livingston",
+    "storeName": "Bravo Supermarket",
+    "title": "LUNA ARTICA EXTRA LARGE COOKED SHRIMP",
     "description": "",
     "price": 9.99,
     "unit": "each",
@@ -6603,8 +6687,8 @@
     "category": "other",
     "type": "weekly-flyer",
     "source": "flipp",
-    "validFrom": "2026-12-07T05:00:00+00:00",
-    "validTo": "2026-12-14T04:59:59+00:00",
+    "validFrom": "2026-12-11T05:00:00+00:00",
+    "validTo": "2026-12-18T04:59:59+00:00",
     "tags": []
   }
 ]
